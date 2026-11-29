@@ -14,6 +14,54 @@
         "color3": "0000ff"
       },
       "license_level": 19,
+      "session_start_time": "2026-11-28T10:45:00Z",
+      "winner_group_id": 1237168,
+      "winner_name": "Lennon Henriquez",
+      "winner_helmet": {
+        "pattern": 67,
+        "color1": "ffffff",
+        "color2": "000000",
+        "color3": "0aff00",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 19,
+      "start_position": 5,
+      "finish_position": 4,
+      "qualifying_time": 0,
+      "laps": 22,
+      "laps_led": 0,
+      "incidents": 1,
+      "points": 171,
+      "strength_of_field": 3369,
+      "subsession_id": 90437546,
+      "old_sub_level": 310,
+      "new_sub_level": 334,
+      "oldi_rating": 3624,
+      "newi_rating": 3687,
+      "track": {
+        "track_id": 95,
+        "track_name": "Sebring International Raceway"
+      },
+      "drop_race": false,
+      "season_year": 2026,
+      "season_quarter": 4,
+      "race_week_num": 10
+    },
+    {
+      "season_id": 6487,
+      "series_id": 447,
+      "series_name": "IMSA iRacing Series by GO Fast",
+      "car_id": 188,
+      "car_class_id": 4011,
+      "livery": {
+        "car_id": 188,
+        "pattern": 2,
+        "color1": "ff0000",
+        "color2": "00ff00",
+        "color3": "0000ff"
+      },
+      "license_level": 19,
       "session_start_time": "2026-11-27T16:45:00Z",
       "winner_group_id": 769233,
       "winner_name": "Michal Zajac2",
@@ -43,7 +91,7 @@
         "track_id": 95,
         "track_name": "Sebring International Raceway"
       },
-      "drop_race": false,
+      "drop_race": true,
       "season_year": 2026,
       "season_quarter": 4,
       "race_week_num": 10
@@ -431,54 +479,6 @@
       "season_year": 2026,
       "season_quarter": 4,
       "race_week_num": 9
-    },
-    {
-      "season_id": 6477,
-      "series_id": 228,
-      "series_name": "GT Sprint Series by Simucube",
-      "car_id": 184,
-      "car_class_id": 2708,
-      "livery": {
-        "car_id": 184,
-        "pattern": 2,
-        "color1": "ff0000",
-        "color2": "00ff00",
-        "color3": "0000ff"
-      },
-      "license_level": 20,
-      "session_start_time": "2026-11-16T20:00:00Z",
-      "winner_group_id": 1253799,
-      "winner_name": "Malden Mliosevic",
-      "winner_helmet": {
-        "pattern": 2,
-        "color1": "ffffff",
-        "color2": "ffffff",
-        "color3": "ffffff",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 19,
-      "start_position": 16,
-      "finish_position": 25,
-      "qualifying_time": 0,
-      "laps": 19,
-      "laps_led": 0,
-      "incidents": 11,
-      "points": 19,
-      "strength_of_field": 4312,
-      "subsession_id": 90167830,
-      "old_sub_level": 417,
-      "new_sub_level": 351,
-      "oldi_rating": 3700,
-      "newi_rating": 3639,
-      "track": {
-        "track_id": 444,
-        "track_name": "Fuji International Speedway"
-      },
-      "drop_race": true,
-      "season_year": 2026,
-      "season_quarter": 4,
-      "race_week_num": 8
     }
   ],
   "cust_id": 18840
