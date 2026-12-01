@@ -1,6 +1,102 @@
 {
   "races": [
     {
+      "season_id": 6444,
+      "series_id": 139,
+      "series_name": "Global Mazda MX-5 Cup by Fanatec",
+      "car_id": 67,
+      "car_class_id": 74,
+      "livery": {
+        "car_id": 67,
+        "pattern": 1,
+        "color1": "1f2892",
+        "color2": "7de54c",
+        "color3": "ffffff"
+      },
+      "license_level": 17,
+      "session_start_time": "2026-11-30T17:00:00Z",
+      "winner_group_id": 825369,
+      "winner_name": "Simone Donchi",
+      "winner_helmet": {
+        "pattern": 1,
+        "color1": "d400ff",
+        "color2": "e24ce6",
+        "color3": "ffffff",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 17,
+      "start_position": 1,
+      "finish_position": 1,
+      "qualifying_time": 0,
+      "laps": 8,
+      "laps_led": 5,
+      "incidents": 2,
+      "points": 172,
+      "strength_of_field": 3026,
+      "subsession_id": 90491582,
+      "old_sub_level": 195,
+      "new_sub_level": 252,
+      "oldi_rating": 5204,
+      "newi_rating": 5252,
+      "track": {
+        "track_id": 467,
+        "track_name": "Virginia International Raceway"
+      },
+      "drop_race": false,
+      "season_year": 2026,
+      "season_quarter": 4,
+      "race_week_num": 10
+    },
+    {
+      "season_id": 6444,
+      "series_id": 139,
+      "series_name": "Global Mazda MX-5 Cup by Fanatec",
+      "car_id": 67,
+      "car_class_id": 74,
+      "livery": {
+        "car_id": 67,
+        "pattern": 1,
+        "color1": "1f2892",
+        "color2": "7de54c",
+        "color3": "ffffff"
+      },
+      "license_level": 17,
+      "session_start_time": "2026-11-30T16:30:00Z",
+      "winner_group_id": 590646,
+      "winner_name": "Cian Geraghty",
+      "winner_helmet": {
+        "pattern": 36,
+        "color1": "f6ec01",
+        "color2": "ed2229",
+        "color3": "089ce5",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 14,
+      "start_position": 4,
+      "finish_position": 4,
+      "qualifying_time": 0,
+      "laps": 8,
+      "laps_led": 0,
+      "incidents": 2,
+      "points": 146,
+      "strength_of_field": 3656,
+      "subsession_id": 90491089,
+      "old_sub_level": 183,
+      "new_sub_level": 195,
+      "oldi_rating": 5189,
+      "newi_rating": 5204,
+      "track": {
+        "track_id": 467,
+        "track_name": "Virginia International Raceway"
+      },
+      "drop_race": true,
+      "season_year": 2026,
+      "season_quarter": 4,
+      "race_week_num": 10
+    },
+    {
       "season_id": 6568,
       "series_id": 599,
       "series_name": "FIA Cross Car Championship",
@@ -139,7 +235,7 @@
         "track_id": 467,
         "track_name": "Virginia International Raceway"
       },
-      "drop_race": false,
+      "drop_race": true,
       "season_year": 2026,
       "season_quarter": 4,
       "race_week_num": 10
@@ -383,102 +479,6 @@
       "season_year": 2026,
       "season_quarter": 4,
       "race_week_num": 10
-    },
-    {
-      "season_id": 6478,
-      "series_id": 444,
-      "series_name": "GT3 Challenge Fixed by Fanatec",
-      "car_id": 133,
-      "car_class_id": 2708,
-      "livery": {
-        "car_id": 133,
-        "pattern": 9,
-        "color1": "000000",
-        "color2": "000000",
-        "color3": "000000"
-      },
-      "license_level": 17,
-      "session_start_time": "2026-11-23T19:15:00Z",
-      "winner_group_id": 913449,
-      "winner_name": "Dalen Bolatov",
-      "winner_helmet": {
-        "pattern": 56,
-        "color1": "444844",
-        "color2": "646464",
-        "color3": "191515",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 18,
-      "start_position": 2,
-      "finish_position": 3,
-      "qualifying_time": 0,
-      "laps": 13,
-      "laps_led": 0,
-      "incidents": 7,
-      "points": 180,
-      "strength_of_field": 3388,
-      "subsession_id": 90330911,
-      "old_sub_level": 153,
-      "new_sub_level": 155,
-      "oldi_rating": 5399,
-      "newi_rating": 5436,
-      "track": {
-        "track_id": 501,
-        "track_name": "Misano World Circuit Marco Simoncelli"
-      },
-      "drop_race": true,
-      "season_year": 2026,
-      "season_quarter": 4,
-      "race_week_num": 9
-    },
-    {
-      "season_id": 6478,
-      "series_id": 444,
-      "series_name": "GT3 Challenge Fixed by Fanatec",
-      "car_id": 184,
-      "car_class_id": 2708,
-      "livery": {
-        "car_id": 184,
-        "pattern": 0,
-        "color1": "000000",
-        "color2": "000000",
-        "color3": "000000"
-      },
-      "license_level": 18,
-      "session_start_time": "2026-11-23T09:15:00Z",
-      "winner_group_id": 1029795,
-      "winner_name": "Kyo Ck Yim",
-      "winner_helmet": {
-        "pattern": 20,
-        "color1": "dee64c",
-        "color2": "a84100",
-        "color3": "ffffff",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 18,
-      "start_position": 3,
-      "finish_position": 3,
-      "qualifying_time": 0,
-      "laps": 13,
-      "laps_led": 0,
-      "incidents": 13,
-      "points": 142,
-      "strength_of_field": 3213,
-      "subsession_id": 90321433,
-      "old_sub_level": 220,
-      "new_sub_level": 153,
-      "oldi_rating": 5379,
-      "newi_rating": 5399,
-      "track": {
-        "track_id": 501,
-        "track_name": "Misano World Circuit Marco Simoncelli"
-      },
-      "drop_race": true,
-      "season_year": 2026,
-      "season_quarter": 4,
-      "race_week_num": 9
     }
   ],
   "cust_id": 825369
