@@ -1,6 +1,54 @@
 {
   "races": [
     {
+      "season_id": 6481,
+      "series_id": 596,
+      "series_name": "GT3 Regional Tour by SensitHaptics - Europe",
+      "car_id": 184,
+      "car_class_id": 2708,
+      "livery": {
+        "car_id": 184,
+        "pattern": 0,
+        "color1": "000000",
+        "color2": "000000",
+        "color3": "000000"
+      },
+      "license_level": 18,
+      "session_start_time": "2026-12-02T15:45:00Z",
+      "winner_group_id": 746523,
+      "winner_name": "Paul Lobmaier",
+      "winner_helmet": {
+        "pattern": 1,
+        "color1": "00aeef",
+        "color2": "f26522",
+        "color3": "0a0a0a",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 17,
+      "start_position": 7,
+      "finish_position": 6,
+      "qualifying_time": 0,
+      "laps": 12,
+      "laps_led": 0,
+      "incidents": 4,
+      "points": 159,
+      "strength_of_field": 3890,
+      "subsession_id": 90536606,
+      "old_sub_level": 252,
+      "new_sub_level": 254,
+      "oldi_rating": 5252,
+      "newi_rating": 5269,
+      "track": {
+        "track_id": 509,
+        "track_name": "Algarve International Circuit"
+      },
+      "drop_race": false,
+      "season_year": 2026,
+      "season_quarter": 4,
+      "race_week_num": 11
+    },
+    {
       "season_id": 6444,
       "series_id": 139,
       "series_name": "Global Mazda MX-5 Cup by Fanatec",
@@ -428,54 +476,6 @@
         "track_name": "Motorsport Arena Oschersleben"
       },
       "drop_race": true,
-      "season_year": 2026,
-      "season_quarter": 4,
-      "race_week_num": 10
-    },
-    {
-      "season_id": 6478,
-      "series_id": 444,
-      "series_name": "GT3 Challenge Fixed by Fanatec",
-      "car_id": 184,
-      "car_class_id": 2708,
-      "livery": {
-        "car_id": 184,
-        "pattern": 0,
-        "color1": "000000",
-        "color2": "000000",
-        "color3": "000000"
-      },
-      "license_level": 17,
-      "session_start_time": "2026-11-26T17:15:00Z",
-      "winner_group_id": 503833,
-      "winner_name": "Dáire McCormack",
-      "winner_helmet": {
-        "pattern": 1,
-        "color1": "5e5e5e",
-        "color2": "111111",
-        "color3": "135324",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 18,
-      "start_position": 6,
-      "finish_position": 18,
-      "qualifying_time": 0,
-      "laps": 0,
-      "laps_led": 0,
-      "incidents": 4,
-      "points": 0,
-      "strength_of_field": 5959,
-      "subsession_id": 90398095,
-      "old_sub_level": 155,
-      "new_sub_level": 143,
-      "oldi_rating": 5436,
-      "newi_rating": 5363,
-      "track": {
-        "track_id": 95,
-        "track_name": "Sebring International Raceway"
-      },
-      "drop_race": false,
       "season_year": 2026,
       "season_quarter": 4,
       "race_week_num": 10
