@@ -226,8 +226,8 @@
     "country": "Italy",
     "classOrder": 5,
     "className": "A",
-    "safetyRating": 2.87,
-    "iRating": 3572
+    "safetyRating": 2.27,
+    "iRating": 3498
   },
   {
     "id": 1205476,
@@ -248,16 +248,6 @@
     "className": "A",
     "safetyRating": 4.99,
     "iRating": 2921
-  },
-  {
-    "id": 872758,
-    "name": "Giuseppe Capitoni",
-    "memberSince": "2023-02-15",
-    "country": "Italy",
-    "classOrder": 5,
-    "className": "A",
-    "safetyRating": 3.85,
-    "iRating": 5582
   },
   {
     "id": 1079917,
