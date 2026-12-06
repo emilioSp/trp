@@ -1,6 +1,54 @@
 {
   "races": [
     {
+      "season_id": 6477,
+      "series_id": 228,
+      "series_name": "GT Sprint Series by Simucube",
+      "car_id": 132,
+      "car_class_id": 2708,
+      "livery": {
+        "car_id": 132,
+        "pattern": 1,
+        "color1": "FF0000",
+        "color2": "00FF00",
+        "color3": "0000FF"
+      },
+      "license_level": 13,
+      "session_start_time": "2026-12-05T20:00:00Z",
+      "winner_group_id": 1009174,
+      "winner_name": "Diego Fernández5",
+      "winner_helmet": {
+        "pattern": 14,
+        "color1": "0021ff",
+        "color2": "000000",
+        "color3": "0021ff",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 18,
+      "start_position": 18,
+      "finish_position": 4,
+      "qualifying_time": 0,
+      "laps": 18,
+      "laps_led": 0,
+      "incidents": 13,
+      "points": 194,
+      "strength_of_field": 3565,
+      "subsession_id": 90611762,
+      "old_sub_level": 142,
+      "new_sub_level": 146,
+      "oldi_rating": 5119,
+      "newi_rating": 5167,
+      "track": {
+        "track_id": 168,
+        "track_name": "Suzuka International Racing Course"
+      },
+      "drop_race": false,
+      "season_year": 2026,
+      "season_quarter": 4,
+      "race_week_num": 11
+    },
+    {
       "season_id": 6478,
       "series_id": 444,
       "series_name": "GT3 Challenge Fixed by Fanatec",
@@ -428,54 +476,6 @@
         "track_name": "Virginia International Raceway"
       },
       "drop_race": true,
-      "season_year": 2026,
-      "season_quarter": 4,
-      "race_week_num": 10
-    },
-    {
-      "season_id": 6568,
-      "series_id": 599,
-      "series_name": "FIA Cross Car Championship",
-      "car_id": 207,
-      "car_class_id": 4092,
-      "livery": {
-        "car_id": 207,
-        "pattern": 4,
-        "color1": "D400FF",
-        "color2": "E24CE6",
-        "color3": "FFFFFF"
-      },
-      "license_level": 7,
-      "session_start_time": "2026-11-27T22:45:00Z",
-      "winner_group_id": 468338,
-      "winner_name": "Alex A Tzakov",
-      "winner_helmet": {
-        "pattern": 66,
-        "color1": "10da20",
-        "color2": "fc0706",
-        "color3": "111111",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 8,
-      "start_position": 4,
-      "finish_position": 7,
-      "qualifying_time": 0,
-      "laps": 0,
-      "laps_led": 0,
-      "incidents": 4,
-      "points": 0,
-      "strength_of_field": 2084,
-      "subsession_id": 90426198,
-      "old_sub_level": 312,
-      "new_sub_level": 308,
-      "oldi_rating": 1729,
-      "newi_rating": 1658,
-      "track": {
-        "track_id": 306,
-        "track_name": "[Legacy] Phoenix Raceway - 2008"
-      },
-      "drop_race": false,
       "season_year": 2026,
       "season_quarter": 4,
       "race_week_num": 10
