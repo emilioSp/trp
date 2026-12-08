@@ -106,8 +106,8 @@
     "country": "Italy",
     "classOrder": 4,
     "className": "B",
-    "safetyRating": 1.74,
-    "iRating": 5170
+    "safetyRating": 1.91,
+    "iRating": 5037
   },
   {
     "id": 970331,
@@ -256,7 +256,7 @@
     "country": "Italy",
     "classOrder": 5,
     "className": "A",
-    "safetyRating": 4.42,
-    "iRating": 4622
+    "safetyRating": 4.05,
+    "iRating": 4610
   }
 ]

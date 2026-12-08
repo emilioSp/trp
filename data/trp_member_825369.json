@@ -14,6 +14,54 @@
         "color3": "FFFFFF"
       },
       "license_level": 13,
+      "session_start_time": "2026-12-07T16:45:00Z",
+      "winner_group_id": 425401,
+      "winner_name": "Paky Caruso",
+      "winner_helmet": {
+        "pattern": 1,
+        "color1": "ffffff",
+        "color2": "ffffff",
+        "color3": "000000",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 15,
+      "start_position": 1,
+      "finish_position": 11,
+      "qualifying_time": 0,
+      "laps": 6,
+      "laps_led": 0,
+      "incidents": 1,
+      "points": 8,
+      "strength_of_field": 2918,
+      "subsession_id": 90657749,
+      "old_sub_level": 174,
+      "new_sub_level": 191,
+      "oldi_rating": 5170,
+      "newi_rating": 5037,
+      "track": {
+        "track_id": 523,
+        "track_name": "Circuit de Spa-Francorchamps"
+      },
+      "drop_race": true,
+      "season_year": 2026,
+      "season_quarter": 4,
+      "race_week_num": 11
+    },
+    {
+      "season_id": 6460,
+      "series_id": 430,
+      "series_name": "TCR Virtual Challenge - Fixed",
+      "car_id": 210,
+      "car_class_id": 3189,
+      "livery": {
+        "car_id": 210,
+        "pattern": 5,
+        "color1": "D400FF",
+        "color2": "E24CE6",
+        "color3": "FFFFFF"
+      },
+      "license_level": 13,
       "session_start_time": "2026-12-06T20:45:00Z",
       "winner_group_id": 1043210,
       "winner_name": "Santiago Barrios",
@@ -431,54 +479,6 @@
       "season_year": 2026,
       "season_quarter": 4,
       "race_week_num": 11
-    },
-    {
-      "season_id": 6444,
-      "series_id": 139,
-      "series_name": "Global Mazda MX-5 Cup by Fanatec",
-      "car_id": 67,
-      "car_class_id": 74,
-      "livery": {
-        "car_id": 67,
-        "pattern": 1,
-        "color1": "1f2892",
-        "color2": "7de54c",
-        "color3": "ffffff"
-      },
-      "license_level": 17,
-      "session_start_time": "2026-11-30T17:00:00Z",
-      "winner_group_id": 825369,
-      "winner_name": "Simone Donchi",
-      "winner_helmet": {
-        "pattern": 1,
-        "color1": "d400ff",
-        "color2": "e24ce6",
-        "color3": "ffffff",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 17,
-      "start_position": 1,
-      "finish_position": 1,
-      "qualifying_time": 0,
-      "laps": 8,
-      "laps_led": 5,
-      "incidents": 2,
-      "points": 172,
-      "strength_of_field": 3026,
-      "subsession_id": 90491582,
-      "old_sub_level": 195,
-      "new_sub_level": 252,
-      "oldi_rating": 5204,
-      "newi_rating": 5252,
-      "track": {
-        "track_id": 467,
-        "track_name": "Virginia International Raceway"
-      },
-      "drop_race": false,
-      "season_year": 2026,
-      "season_quarter": 4,
-      "race_week_num": 10
     }
   ],
   "cust_id": 825369
