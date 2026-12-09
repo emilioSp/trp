@@ -1,4 +1,5 @@
 {
+  "cust_id": 825369,
   "stats": [
     {
       "category_id": 1,
@@ -21,20 +22,20 @@
     {
       "category_id": 5,
       "category": "Sports Car",
-      "starts": 778,
+      "starts": 779,
       "wins": 142,
       "top5": 391,
       "poles": 135,
       "avg_start_position": 8,
       "avg_finish_position": 9,
-      "laps": 8218,
+      "laps": 8227,
       "laps_led": 1526,
-      "avg_incidents": 5.5348,
+      "avg_incidents": 5.5457,
       "avg_points": 105,
-      "win_percentage": 18.25,
-      "top5_percentage": 50.26,
-      "laps_led_percentage": 18.57,
-      "poles_percentage": 17.35
+      "win_percentage": 18.23,
+      "top5_percentage": 50.19,
+      "laps_led_percentage": 18.55,
+      "poles_percentage": 17.33
     },
     {
       "category_id": 6,
@@ -108,6 +109,5 @@
       "laps_led_percentage": 17.48,
       "poles_percentage": 8.43
     }
-  ],
-  "cust_id": 825369
+  ]
 }

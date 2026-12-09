@@ -1,4 +1,5 @@
 {
+  "cust_id": 812737,
   "stats": [
     {
       "category_id": 1,
@@ -108,6 +109,5 @@
       "laps_led_percentage": 2.9,
       "poles_percentage": 2.65
     }
-  ],
-  "cust_id": 812737
+  ]
 }
