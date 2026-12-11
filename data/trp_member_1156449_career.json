@@ -4,20 +4,20 @@
     {
       "category_id": 1,
       "category": "Oval",
-      "starts": 21,
+      "starts": 22,
       "wins": 5,
       "top5": 8,
       "poles": 5,
       "avg_start_position": 5,
       "avg_finish_position": 7,
-      "laps": 557,
+      "laps": 588,
       "laps_led": 199,
-      "avg_incidents": 8.8095,
-      "avg_points": 30,
-      "win_percentage": 23.81,
-      "top5_percentage": 38.1,
-      "laps_led_percentage": 35.73,
-      "poles_percentage": 23.81
+      "avg_incidents": 8.5909,
+      "avg_points": 29,
+      "win_percentage": 22.73,
+      "top5_percentage": 36.36,
+      "laps_led_percentage": 33.84,
+      "poles_percentage": 22.73
     },
     {
       "category_id": 5,
