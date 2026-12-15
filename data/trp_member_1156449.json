@@ -1,6 +1,54 @@
 {
   "races": [
     {
+      "season_id": 6662,
+      "series_id": 228,
+      "series_name": "GT Sprint Series by Simucube",
+      "car_id": 184,
+      "car_class_id": 2708,
+      "livery": {
+        "car_id": 184,
+        "pattern": 11,
+        "color1": "000000",
+        "color2": "FF0000",
+        "color3": "FFFFFF"
+      },
+      "license_level": 14,
+      "session_start_time": "2026-12-15T14:00:00Z",
+      "winner_group_id": 1166273,
+      "winner_name": "Burt Gildenhuys",
+      "winner_helmet": {
+        "pattern": 6,
+        "color1": "ffffff",
+        "color2": "000000",
+        "color3": "000000",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 19,
+      "start_position": 13,
+      "finish_position": 17,
+      "qualifying_time": 0,
+      "laps": 22,
+      "laps_led": 0,
+      "incidents": 8,
+      "points": 75,
+      "strength_of_field": 2831,
+      "subsession_id": 90762104,
+      "old_sub_level": 263,
+      "new_sub_level": 261,
+      "oldi_rating": 2918,
+      "newi_rating": 2902,
+      "track": {
+        "track_id": 239,
+        "track_name": "Autodromo Nazionale Monza"
+      },
+      "drop_race": false,
+      "season_year": 2027,
+      "season_quarter": 1,
+      "race_week_num": 0
+    },
+    {
       "season_id": 6782,
       "series_id": 604,
       "series_name": "13th Week Mini Stock Cup",
@@ -428,54 +476,6 @@
         "track_name": "USA International Speedway"
       },
       "drop_race": false,
-      "season_year": 2026,
-      "season_quarter": 4,
-      "race_week_num": 11
-    },
-    {
-      "season_id": 6488,
-      "series_id": 539,
-      "series_name": "IMSA iRacing Series - Fixed by GO Fast",
-      "car_id": 184,
-      "car_class_id": 4011,
-      "livery": {
-        "car_id": 184,
-        "pattern": 11,
-        "color1": "000000",
-        "color2": "FF0000",
-        "color3": "FFFFFF"
-      },
-      "license_level": 17,
-      "session_start_time": "2026-12-01T13:45:00Z",
-      "winner_group_id": 1294243,
-      "winner_name": "Emanuele Romanelli",
-      "winner_helmet": {
-        "pattern": 65,
-        "color1": "0012ff",
-        "color2": "ffffff",
-        "color3": "ff0000",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 18,
-      "start_position": 17,
-      "finish_position": 16,
-      "qualifying_time": 0,
-      "laps": 19,
-      "laps_led": 0,
-      "incidents": 6,
-      "points": 89,
-      "strength_of_field": 2989,
-      "subsession_id": 90511901,
-      "old_sub_level": 103,
-      "new_sub_level": 115,
-      "oldi_rating": 2956,
-      "newi_rating": 2957,
-      "track": {
-        "track_id": 239,
-        "track_name": "Autodromo Nazionale Monza"
-      },
-      "drop_race": true,
       "season_year": 2026,
       "season_quarter": 4,
       "race_week_num": 11

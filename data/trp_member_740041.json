@@ -1,6 +1,54 @@
 {
   "races": [
     {
+      "season_id": 6788,
+      "series_id": 449,
+      "series_name": "13th Week GT3 Challenge - Fixed",
+      "car_id": 184,
+      "car_class_id": 2708,
+      "livery": {
+        "car_id": 184,
+        "pattern": 18,
+        "color1": "0fa105",
+        "color2": "f7f7f7",
+        "color3": "bf2304"
+      },
+      "license_level": 14,
+      "session_start_time": "2026-12-14T21:00:00Z",
+      "winner_group_id": 1182205,
+      "winner_name": "Dragos A Butnaru",
+      "winner_helmet": {
+        "pattern": 10,
+        "color1": "876b09",
+        "color2": "000000",
+        "color3": "876b09",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 14,
+      "start_position": 28,
+      "finish_position": 28,
+      "qualifying_time": 0,
+      "laps": 0,
+      "laps_led": 0,
+      "incidents": 0,
+      "points": 0,
+      "strength_of_field": 2249,
+      "subsession_id": 90746907,
+      "old_sub_level": 256,
+      "new_sub_level": 256,
+      "oldi_rating": 2455,
+      "newi_rating": 2352,
+      "track": {
+        "track_id": 434,
+        "track_name": "Watkins Glen International"
+      },
+      "drop_race": false,
+      "season_year": 2026,
+      "season_quarter": 4,
+      "race_week_num": 6
+    },
+    {
       "season_id": 6304,
       "series_id": 595,
       "series_name": "GT3 Regional Tour by SensitHaptics - Americas",
@@ -431,54 +479,6 @@
       "season_year": 2026,
       "season_quarter": 2,
       "race_week_num": 3
-    },
-    {
-      "season_id": 6124,
-      "series_id": 447,
-      "series_name": "IMSA iRacing Series by GO Fast",
-      "car_id": 156,
-      "car_class_id": 4011,
-      "livery": {
-        "car_id": 156,
-        "pattern": 17,
-        "color1": "f7f7f7",
-        "color2": "0fa105",
-        "color3": "bf2304"
-      },
-      "license_level": 18,
-      "session_start_time": "2026-04-06T20:45:00Z",
-      "winner_group_id": 1181352,
-      "winner_name": "Freddie Burden",
-      "winner_helmet": {
-        "pattern": 0,
-        "color1": "ffffff",
-        "color2": "000000",
-        "color3": "00d9ff",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 17,
-      "start_position": 13,
-      "finish_position": 7,
-      "qualifying_time": 0,
-      "laps": 28,
-      "laps_led": 0,
-      "incidents": 13,
-      "points": 113,
-      "strength_of_field": 2385,
-      "subsession_id": 84800471,
-      "old_sub_level": 232,
-      "new_sub_level": 227,
-      "oldi_rating": 2548,
-      "newi_rating": 2594,
-      "track": {
-        "track_id": 390,
-        "track_name": "Hockenheimring Baden-Württemberg"
-      },
-      "drop_race": false,
-      "season_year": 2026,
-      "season_quarter": 2,
-      "race_week_num": 2
     }
   ],
   "cust_id": 740041
