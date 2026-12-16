@@ -1,6 +1,54 @@
 {
   "races": [
     {
+      "season_id": 6647,
+      "series_id": 491,
+      "series_name": "GT4 Challenge by Falken Tyre",
+      "car_id": 157,
+      "car_class_id": 2268,
+      "livery": {
+        "car_id": 157,
+        "pattern": 9,
+        "color1": "000000",
+        "color2": "320a5a",
+        "color3": "0f1562"
+      },
+      "license_level": 20,
+      "session_start_time": "2026-12-15T18:30:00Z",
+      "winner_group_id": 282699,
+      "winner_name": "Jannik Boekhoff",
+      "winner_helmet": {
+        "pattern": 58,
+        "color1": "FCF8F8",
+        "color2": "CC0E00",
+        "color3": "F1FA00",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 18,
+      "start_position": 16,
+      "finish_position": 25,
+      "qualifying_time": 0,
+      "laps": 9,
+      "laps_led": 0,
+      "incidents": 7,
+      "points": 24,
+      "strength_of_field": 2712,
+      "subsession_id": 90766380,
+      "old_sub_level": 435,
+      "new_sub_level": 413,
+      "oldi_rating": 2563,
+      "newi_rating": 2499,
+      "track": {
+        "track_id": 390,
+        "track_name": "Hockenheimring Baden-Württemberg"
+      },
+      "drop_race": false,
+      "season_year": 2027,
+      "season_quarter": 1,
+      "race_week_num": 0
+    },
+    {
       "season_id": 6487,
       "series_id": 447,
       "series_name": "IMSA iRacing Series by GO Fast",
@@ -430,54 +478,6 @@
       "drop_race": false,
       "season_year": 2026,
       "season_quarter": 4,
-      "race_week_num": 0
-    },
-    {
-      "season_id": 6618,
-      "series_id": 597,
-      "series_name": "Suzuka 1000km Presented by PIMAX",
-      "car_id": 173,
-      "car_class_id": 2708,
-      "livery": {
-        "car_id": 173,
-        "pattern": 0,
-        "color1": "2a3795",
-        "color2": "ed2129",
-        "color3": "ffffff"
-      },
-      "license_level": 20,
-      "session_start_time": "2026-09-12T16:00:00Z",
-      "winner_group_id": -536541,
-      "winner_name": "M&M Racing Endurance",
-      "winner_helmet": {
-        "pattern": -1,
-        "color1": "N/A",
-        "color2": "N/A",
-        "color3": "N/A",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": -1,
-      "start_position": 59,
-      "finish_position": 11,
-      "qualifying_time": 0,
-      "laps": 62,
-      "laps_led": 0,
-      "incidents": 26,
-      "points": 122,
-      "strength_of_field": 2296,
-      "subsession_id": 88609148,
-      "old_sub_level": 460,
-      "new_sub_level": 357,
-      "oldi_rating": 2411,
-      "newi_rating": 2436,
-      "track": {
-        "track_id": 168,
-        "track_name": "Suzuka International Racing Course"
-      },
-      "drop_race": false,
-      "season_year": 2026,
-      "season_quarter": 3,
       "race_week_num": 0
     }
   ],

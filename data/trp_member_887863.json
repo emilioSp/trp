@@ -1,6 +1,54 @@
 {
   "races": [
     {
+      "season_id": 6662,
+      "series_id": 228,
+      "series_name": "GT Sprint Series by Simucube",
+      "car_id": 188,
+      "car_class_id": 2708,
+      "livery": {
+        "car_id": 188,
+        "pattern": 3,
+        "color1": "ff0000",
+        "color2": "00ff00",
+        "color3": "0000ff"
+      },
+      "license_level": 20,
+      "session_start_time": "2026-12-16T00:00:00Z",
+      "winner_group_id": 1308087,
+      "winner_name": "Della Rodolfa Marco",
+      "winner_helmet": {
+        "pattern": 15,
+        "color1": "2f318d",
+        "color2": "151515",
+        "color3": "2f318d",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 19,
+      "start_position": 12,
+      "finish_position": 12,
+      "qualifying_time": 0,
+      "laps": 23,
+      "laps_led": 0,
+      "incidents": 4,
+      "points": 103,
+      "strength_of_field": 2734,
+      "subsession_id": 90772671,
+      "old_sub_level": 499,
+      "new_sub_level": 488,
+      "oldi_rating": 2921,
+      "newi_rating": 2936,
+      "track": {
+        "track_id": 239,
+        "track_name": "Autodromo Nazionale Monza"
+      },
+      "drop_race": false,
+      "season_year": 2027,
+      "season_quarter": 1,
+      "race_week_num": 0
+    },
+    {
       "season_id": 6487,
       "series_id": 447,
       "series_name": "IMSA iRacing Series by GO Fast",
@@ -431,54 +479,6 @@
       "season_year": 2026,
       "season_quarter": 4,
       "race_week_num": 3
-    },
-    {
-      "season_id": 6301,
-      "series_id": 228,
-      "series_name": "GT Sprint Series by Simucube",
-      "car_id": 185,
-      "car_class_id": 2708,
-      "livery": {
-        "car_id": 185,
-        "pattern": 1,
-        "color1": "ff0000",
-        "color2": "00ff00",
-        "color3": "0000ff"
-      },
-      "license_level": 20,
-      "session_start_time": "2026-07-20T16:00:00Z",
-      "winner_group_id": 829050,
-      "winner_name": "Manuel Hidalgo",
-      "winner_helmet": {
-        "pattern": 1,
-        "color1": "ed2129",
-        "color2": "ffffff",
-        "color3": "2a3795",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 20,
-      "start_position": 22,
-      "finish_position": 17,
-      "qualifying_time": 0,
-      "laps": 23,
-      "laps_led": 0,
-      "incidents": 2,
-      "points": 81,
-      "strength_of_field": 3256,
-      "subsession_id": 87343872,
-      "old_sub_level": 489,
-      "new_sub_level": 499,
-      "oldi_rating": 2784,
-      "newi_rating": 2783,
-      "track": {
-        "track_id": 465,
-        "track_name": "Virginia International Raceway"
-      },
-      "drop_race": false,
-      "season_year": 2026,
-      "season_quarter": 3,
-      "race_week_num": 4
     }
   ],
   "cust_id": 887863

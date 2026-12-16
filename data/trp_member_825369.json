@@ -1,6 +1,54 @@
 {
   "races": [
     {
+      "season_id": 6665,
+      "series_id": 595,
+      "series_name": "GT3 Regional Tour by SensitHaptics - Americas",
+      "car_id": 156,
+      "car_class_id": 2708,
+      "livery": {
+        "car_id": 156,
+        "pattern": 18,
+        "color1": "d400ff",
+        "color2": "e24ce6",
+        "color3": "ffffff"
+      },
+      "license_level": 14,
+      "session_start_time": "2026-12-15T20:45:00Z",
+      "winner_group_id": 888164,
+      "winner_name": "Diana Perez",
+      "winner_helmet": {
+        "pattern": 28,
+        "color1": "fded0e",
+        "color2": "d30404",
+        "color3": "000000",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 18,
+      "start_position": 17,
+      "finish_position": 7,
+      "qualifying_time": 0,
+      "laps": 12,
+      "laps_led": 0,
+      "incidents": 2,
+      "points": 163,
+      "strength_of_field": 4431,
+      "subsession_id": 90769086,
+      "old_sub_level": 252,
+      "new_sub_level": 267,
+      "oldi_rating": 5130,
+      "newi_rating": 5148,
+      "track": {
+        "track_id": 465,
+        "track_name": "Virginia International Raceway"
+      },
+      "drop_race": false,
+      "season_year": 2027,
+      "season_quarter": 1,
+      "race_week_num": 0
+    },
+    {
       "season_id": 6792,
       "series_id": 611,
       "series_name": "13th Week Super Formula Lights Series",
@@ -431,54 +479,6 @@
       "season_year": 2026,
       "season_quarter": 4,
       "race_week_num": 5
-    },
-    {
-      "season_id": 6788,
-      "series_id": 449,
-      "series_name": "13th Week GT3 Challenge - Fixed",
-      "car_id": 132,
-      "car_class_id": 2708,
-      "livery": {
-        "car_id": 132,
-        "pattern": 1,
-        "color1": "FF0000",
-        "color2": "00FF00",
-        "color3": "0000FF"
-      },
-      "license_level": 13,
-      "session_start_time": "2026-12-12T21:00:00Z",
-      "winner_group_id": 1033501,
-      "winner_name": "Borys Lyzen2",
-      "winner_helmet": {
-        "pattern": 64,
-        "color1": "46a823",
-        "color2": "ffffff",
-        "color3": "d71a1a",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 17,
-      "start_position": 28,
-      "finish_position": 27,
-      "qualifying_time": 0,
-      "laps": 1,
-      "laps_led": 0,
-      "incidents": 4,
-      "points": 20,
-      "strength_of_field": 4708,
-      "subsession_id": 90721481,
-      "old_sub_level": 178,
-      "new_sub_level": 165,
-      "oldi_rating": 5137,
-      "newi_rating": 5054,
-      "track": {
-        "track_id": 127,
-        "track_name": "Road Atlanta"
-      },
-      "drop_race": true,
-      "season_year": 2026,
-      "season_quarter": 4,
-      "race_week_num": 4
     }
   ],
   "cust_id": 825369

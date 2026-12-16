@@ -1,6 +1,54 @@
 {
   "races": [
     {
+      "season_id": 6645,
+      "series_id": 430,
+      "series_name": "TCR Virtual Challenge - Fixed",
+      "car_id": 210,
+      "car_class_id": 3189,
+      "livery": {
+        "car_id": 210,
+        "pattern": 19,
+        "color1": "24acf9",
+        "color2": "1e20e8",
+        "color3": "0a35e9"
+      },
+      "license_level": 20,
+      "session_start_time": "2026-12-15T20:45:00Z",
+      "winner_group_id": 422098,
+      "winner_name": "Tony Walker4",
+      "winner_helmet": {
+        "pattern": 1,
+        "color1": "111111",
+        "color2": "fc0706",
+        "color3": "ffffff",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 19,
+      "start_position": 3,
+      "finish_position": 3,
+      "qualifying_time": 0,
+      "laps": 14,
+      "laps_led": 0,
+      "incidents": 0,
+      "points": 126,
+      "strength_of_field": 2339,
+      "subsession_id": 90769067,
+      "old_sub_level": 412,
+      "new_sub_level": 420,
+      "oldi_rating": 4653,
+      "newi_rating": 4678,
+      "track": {
+        "track_id": 185,
+        "track_name": "Oulton Park Circuit"
+      },
+      "drop_race": false,
+      "season_year": 2027,
+      "season_quarter": 1,
+      "race_week_num": 0
+    },
+    {
       "season_id": 6646,
       "series_id": 503,
       "series_name": "TCR Virtual Challenge",
@@ -428,54 +476,6 @@
         "track_name": "St. Petersburg Grand Prix"
       },
       "drop_race": false,
-      "season_year": 2026,
-      "season_quarter": 4,
-      "race_week_num": 9
-    },
-    {
-      "season_id": 6461,
-      "series_id": 503,
-      "series_name": "TCR Virtual Challenge",
-      "car_id": 210,
-      "car_class_id": 3189,
-      "livery": {
-        "car_id": 210,
-        "pattern": 19,
-        "color1": "24acf9",
-        "color2": "1e20e8",
-        "color3": "0a35e9"
-      },
-      "license_level": 19,
-      "session_start_time": "2026-11-21T13:45:00Z",
-      "winner_group_id": 1079917,
-      "winner_name": "Augusto Saccoccio",
-      "winner_helmet": {
-        "pattern": 23,
-        "color1": "ebf0f3",
-        "color2": "ececf1",
-        "color3": "e9ebef",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 19,
-      "start_position": 1,
-      "finish_position": 1,
-      "qualifying_time": 0,
-      "laps": 11,
-      "laps_led": 11,
-      "incidents": 0,
-      "points": 86,
-      "strength_of_field": 1429,
-      "subsession_id": 90277904,
-      "old_sub_level": 332,
-      "new_sub_level": 341,
-      "oldi_rating": 4564,
-      "newi_rating": 4585,
-      "track": {
-        "track_id": 239,
-        "track_name": "Autodromo Nazionale Monza"
-      },
-      "drop_race": true,
       "season_year": 2026,
       "season_quarter": 4,
       "race_week_num": 9
