@@ -14,6 +14,54 @@
         "color3": "0000ff"
       },
       "license_level": 20,
+      "session_start_time": "2026-12-17T00:00:00Z",
+      "winner_group_id": 1449856,
+      "winner_name": "Maxo Dag",
+      "winner_helmet": {
+        "pattern": 32,
+        "color1": "000000",
+        "color2": "f1d30b",
+        "color3": "cfcfcf",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 19,
+      "start_position": 28,
+      "finish_position": 12,
+      "qualifying_time": 0,
+      "laps": 23,
+      "laps_led": 0,
+      "incidents": 0,
+      "points": 110,
+      "strength_of_field": 2942,
+      "subsession_id": 90796523,
+      "old_sub_level": 488,
+      "new_sub_level": 497,
+      "oldi_rating": 2936,
+      "newi_rating": 2957,
+      "track": {
+        "track_id": 239,
+        "track_name": "Autodromo Nazionale Monza"
+      },
+      "drop_race": false,
+      "season_year": 2027,
+      "season_quarter": 1,
+      "race_week_num": 0
+    },
+    {
+      "season_id": 6662,
+      "series_id": 228,
+      "series_name": "GT Sprint Series by Simucube",
+      "car_id": 188,
+      "car_class_id": 2708,
+      "livery": {
+        "car_id": 188,
+        "pattern": 3,
+        "color1": "ff0000",
+        "color2": "00ff00",
+        "color3": "0000ff"
+      },
+      "license_level": 20,
       "session_start_time": "2026-12-16T00:00:00Z",
       "winner_group_id": 1308087,
       "winner_name": "Della Rodolfa Marco",
@@ -43,7 +91,7 @@
         "track_id": 239,
         "track_name": "Autodromo Nazionale Monza"
       },
-      "drop_race": false,
+      "drop_race": true,
       "season_year": 2027,
       "season_quarter": 1,
       "race_week_num": 0
@@ -423,54 +471,6 @@
       "new_sub_level": 461,
       "oldi_rating": 2755,
       "newi_rating": 2750,
-      "track": {
-        "track_id": 349,
-        "track_name": "Circuit de Barcelona Catalunya"
-      },
-      "drop_race": true,
-      "season_year": 2026,
-      "season_quarter": 4,
-      "race_week_num": 3
-    },
-    {
-      "season_id": 6482,
-      "series_id": 535,
-      "series_name": "GTE Sprint Series",
-      "car_id": 93,
-      "car_class_id": 100,
-      "livery": {
-        "car_id": 93,
-        "pattern": 11,
-        "color1": "000000",
-        "color2": "000000",
-        "color3": "000000"
-      },
-      "license_level": 20,
-      "session_start_time": "2026-10-06T21:00:00Z",
-      "winner_group_id": 653354,
-      "winner_name": "Gerold Steiner",
-      "winner_helmet": {
-        "pattern": 62,
-        "color1": "a8a8a8",
-        "color2": "0c13de",
-        "color3": "ffffff",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 19,
-      "start_position": 13,
-      "finish_position": 17,
-      "qualifying_time": 0,
-      "laps": 23,
-      "laps_led": 0,
-      "incidents": 6,
-      "points": 58,
-      "strength_of_field": 2308,
-      "subsession_id": 89175411,
-      "old_sub_level": 499,
-      "new_sub_level": 476,
-      "oldi_rating": 2783,
-      "newi_rating": 2755,
       "track": {
         "track_id": 349,
         "track_name": "Circuit de Barcelona Catalunya"

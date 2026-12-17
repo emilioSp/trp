@@ -14,6 +14,54 @@
         "color3": "0f1562"
       },
       "license_level": 20,
+      "session_start_time": "2026-12-16T16:30:00Z",
+      "winner_group_id": 1477478,
+      "winner_name": "Icaro Albano",
+      "winner_helmet": {
+        "pattern": 67,
+        "color1": "ffffff",
+        "color2": "2e358f",
+        "color3": "ec232d",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 13,
+      "start_position": 4,
+      "finish_position": 3,
+      "qualifying_time": 0,
+      "laps": 12,
+      "laps_led": 0,
+      "incidents": 8,
+      "points": 139,
+      "strength_of_field": 2428,
+      "subsession_id": 90788301,
+      "old_sub_level": 413,
+      "new_sub_level": 354,
+      "oldi_rating": 2499,
+      "newi_rating": 2578,
+      "track": {
+        "track_id": 390,
+        "track_name": "Hockenheimring Baden-Württemberg"
+      },
+      "drop_race": false,
+      "season_year": 2027,
+      "season_quarter": 1,
+      "race_week_num": 0
+    },
+    {
+      "season_id": 6647,
+      "series_id": 491,
+      "series_name": "GT4 Challenge by Falken Tyre",
+      "car_id": 157,
+      "car_class_id": 2268,
+      "livery": {
+        "car_id": 157,
+        "pattern": 9,
+        "color1": "000000",
+        "color2": "320a5a",
+        "color3": "0f1562"
+      },
+      "license_level": 20,
       "session_start_time": "2026-12-15T18:30:00Z",
       "winner_group_id": 282699,
       "winner_name": "Jannik Boekhoff",
@@ -43,7 +91,7 @@
         "track_id": 390,
         "track_name": "Hockenheimring Baden-Württemberg"
       },
-      "drop_race": false,
+      "drop_race": true,
       "season_year": 2027,
       "season_quarter": 1,
       "race_week_num": 0
@@ -423,54 +471,6 @@
       "new_sub_level": 390,
       "oldi_rating": 2395,
       "newi_rating": 2422,
-      "track": {
-        "track_id": 341,
-        "track_name": "Silverstone Circuit"
-      },
-      "drop_race": false,
-      "season_year": 2026,
-      "season_quarter": 4,
-      "race_week_num": 0
-    },
-    {
-      "season_id": 6477,
-      "series_id": 228,
-      "series_name": "GT Sprint Series by Simucube",
-      "car_id": 156,
-      "car_class_id": 2708,
-      "livery": {
-        "car_id": 156,
-        "pattern": 22,
-        "color1": "000000",
-        "color2": "320a5a",
-        "color3": "0f1562"
-      },
-      "license_level": 19,
-      "session_start_time": "2026-09-18T16:00:00Z",
-      "winner_group_id": 1501367,
-      "winner_name": "Artem Sergeevich Smirnov",
-      "winner_helmet": {
-        "pattern": 1,
-        "color1": "2e358f",
-        "color2": "ec232d",
-        "color3": "0a0a0a",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 15,
-      "start_position": 14,
-      "finish_position": 21,
-      "qualifying_time": 0,
-      "laps": 20,
-      "laps_led": 0,
-      "incidents": 3,
-      "points": 43,
-      "strength_of_field": 2425,
-      "subsession_id": 88729102,
-      "old_sub_level": 357,
-      "new_sub_level": 367,
-      "oldi_rating": 2436,
-      "newi_rating": 2395,
       "track": {
         "track_id": 341,
         "track_name": "Silverstone Circuit"

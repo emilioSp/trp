@@ -1,6 +1,54 @@
 {
   "races": [
     {
+      "season_id": 6663,
+      "series_id": 444,
+      "series_name": "GT3 Challenge Fixed by Fanatec",
+      "car_id": 156,
+      "car_class_id": 2708,
+      "livery": {
+        "car_id": 156,
+        "pattern": 21,
+        "color1": "FFFFFF",
+        "color2": "ED1C24",
+        "color3": "CFDD28"
+      },
+      "license_level": 18,
+      "session_start_time": "2026-12-16T17:15:00Z",
+      "winner_group_id": 1224322,
+      "winner_name": "Andrea Mosca2",
+      "winner_helmet": {
+        "pattern": 8,
+        "color1": "ff0000",
+        "color2": "000000",
+        "color3": "ffffff",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 14,
+      "start_position": 17,
+      "finish_position": 6,
+      "qualifying_time": 0,
+      "laps": 12,
+      "laps_led": 0,
+      "incidents": 8,
+      "points": 97,
+      "strength_of_field": 2163,
+      "subsession_id": 90789057,
+      "old_sub_level": 213,
+      "new_sub_level": 155,
+      "oldi_rating": 2193,
+      "newi_rating": 2236,
+      "track": {
+        "track_id": 239,
+        "track_name": "Autodromo Nazionale Monza"
+      },
+      "drop_race": false,
+      "season_year": 2027,
+      "season_quarter": 1,
+      "race_week_num": 0
+    },
+    {
       "season_id": 6481,
       "series_id": 596,
       "series_name": "GT3 Regional Tour by SensitHaptics - Europe",
@@ -431,54 +479,6 @@
       "season_year": 2026,
       "season_quarter": 4,
       "race_week_num": 2
-    },
-    {
-      "season_id": 6481,
-      "series_id": 596,
-      "series_name": "GT3 Regional Tour by SensitHaptics - Europe",
-      "car_id": 156,
-      "car_class_id": 2708,
-      "livery": {
-        "car_id": 156,
-        "pattern": 21,
-        "color1": "FFFFFF",
-        "color2": "ED1C24",
-        "color3": "CFDD28"
-      },
-      "license_level": 18,
-      "session_start_time": "2026-09-26T09:45:00Z",
-      "winner_group_id": 741696,
-      "winner_name": "Marlon Birdsall2",
-      "winner_helmet": {
-        "pattern": 1,
-        "color1": "0a0a0a",
-        "color2": "f26522",
-        "color3": "00aeef",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 17,
-      "start_position": 13,
-      "finish_position": 15,
-      "qualifying_time": 0,
-      "laps": 10,
-      "laps_led": 0,
-      "incidents": 8,
-      "points": 21,
-      "strength_of_field": 2946,
-      "subsession_id": 88921097,
-      "old_sub_level": 258,
-      "new_sub_level": 238,
-      "oldi_rating": 2461,
-      "newi_rating": 2407,
-      "track": {
-        "track_id": 250,
-        "track_name": "Nürburgring Grand-Prix-Strecke"
-      },
-      "drop_race": true,
-      "season_year": 2026,
-      "season_quarter": 4,
-      "race_week_num": 1
     }
   ],
   "cust_id": 1229781

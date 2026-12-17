@@ -14,6 +14,54 @@
         "color3": "fffa00"
       },
       "license_level": 18,
+      "session_start_time": "2026-12-16T18:45:00Z",
+      "winner_group_id": 1014241,
+      "winner_name": "Jack Anthony Brown",
+      "winner_helmet": {
+        "pattern": 24,
+        "color1": "ffffff",
+        "color2": "ffffff",
+        "color3": "00d2f7",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 14,
+      "start_position": 3,
+      "finish_position": 4,
+      "qualifying_time": 0,
+      "laps": 14,
+      "laps_led": 0,
+      "incidents": 6,
+      "points": 91,
+      "strength_of_field": 2002,
+      "subsession_id": 90790701,
+      "old_sub_level": 229,
+      "new_sub_level": 220,
+      "oldi_rating": 4375,
+      "newi_rating": 4376,
+      "track": {
+        "track_id": 185,
+        "track_name": "Oulton Park Circuit"
+      },
+      "drop_race": true,
+      "season_year": 2027,
+      "season_quarter": 1,
+      "race_week_num": 0
+    },
+    {
+      "season_id": 6645,
+      "series_id": 430,
+      "series_name": "TCR Virtual Challenge - Fixed",
+      "car_id": 146,
+      "car_class_id": 3189,
+      "livery": {
+        "car_id": 146,
+        "pattern": 9,
+        "color1": "09ffc2",
+        "color2": "0080ff",
+        "color3": "fffa00"
+      },
+      "license_level": 18,
       "session_start_time": "2026-12-15T18:45:00Z",
       "winner_group_id": 83741,
       "winner_name": "Andre Castro",
@@ -431,54 +479,6 @@
       "season_year": 2026,
       "season_quarter": 4,
       "race_week_num": 9
-    },
-    {
-      "season_id": 6461,
-      "series_id": 503,
-      "series_name": "TCR Virtual Challenge",
-      "car_id": 146,
-      "car_class_id": 3189,
-      "livery": {
-        "car_id": 146,
-        "pattern": 9,
-        "color1": "09ffc2",
-        "color2": "0080ff",
-        "color3": "fffa00"
-      },
-      "license_level": 19,
-      "session_start_time": "2026-10-25T17:45:00Z",
-      "winner_group_id": 970331,
-      "winner_name": "Salvatore Gueli",
-      "winner_helmet": {
-        "pattern": 17,
-        "color1": "00ffbf",
-        "color2": "8b21ed",
-        "color3": "d9ffdd",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 19,
-      "start_position": 1,
-      "finish_position": 1,
-      "qualifying_time": 0,
-      "laps": 15,
-      "laps_led": 14,
-      "incidents": 1,
-      "points": 108,
-      "strength_of_field": 1788,
-      "subsession_id": 89636660,
-      "old_sub_level": 366,
-      "new_sub_level": 380,
-      "oldi_rating": 4499,
-      "newi_rating": 4531,
-      "track": {
-        "track_id": 553,
-        "track_name": "Charlotte Motor Speedway"
-      },
-      "drop_race": false,
-      "season_year": 2026,
-      "season_quarter": 4,
-      "race_week_num": 5
     }
   ],
   "cust_id": 970331
