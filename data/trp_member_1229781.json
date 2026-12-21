@@ -14,6 +14,54 @@
         "color3": "CFDD28"
       },
       "license_level": 17,
+      "session_start_time": "2026-12-20T11:15:00Z",
+      "winner_group_id": 1229781,
+      "winner_name": "Emanuelec Marsilla",
+      "winner_helmet": {
+        "pattern": 1,
+        "color1": "ffffff",
+        "color2": "ed1c24",
+        "color3": "cfdd28",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 17,
+      "start_position": 7,
+      "finish_position": 1,
+      "qualifying_time": 0,
+      "laps": 12,
+      "laps_led": 4,
+      "incidents": 2,
+      "points": 133,
+      "strength_of_field": 2178,
+      "subsession_id": 90880767,
+      "old_sub_level": 133,
+      "new_sub_level": 146,
+      "oldi_rating": 2162,
+      "newi_rating": 2257,
+      "track": {
+        "track_id": 239,
+        "track_name": "Autodromo Nazionale Monza"
+      },
+      "drop_race": false,
+      "season_year": 2027,
+      "season_quarter": 1,
+      "race_week_num": 0
+    },
+    {
+      "season_id": 6663,
+      "series_id": 444,
+      "series_name": "GT3 Challenge Fixed by Fanatec",
+      "car_id": 156,
+      "car_class_id": 2708,
+      "livery": {
+        "car_id": 156,
+        "pattern": 21,
+        "color1": "FFFFFF",
+        "color2": "ED1C24",
+        "color3": "CFDD28"
+      },
+      "license_level": 17,
       "session_start_time": "2026-12-17T17:15:00Z",
       "winner_group_id": 1454802,
       "winner_name": "Eugenes Mozgunov",
@@ -91,7 +139,7 @@
         "track_id": 239,
         "track_name": "Autodromo Nazionale Monza"
       },
-      "drop_race": false,
+      "drop_race": true,
       "season_year": 2027,
       "season_quarter": 1,
       "race_week_num": 0
@@ -428,54 +476,6 @@
         "track_name": "Circuit Zandvoort"
       },
       "drop_race": true,
-      "season_year": 2026,
-      "season_quarter": 4,
-      "race_week_num": 2
-    },
-    {
-      "season_id": 6477,
-      "series_id": 228,
-      "series_name": "GT Sprint Series by Simucube",
-      "car_id": 173,
-      "car_class_id": 2708,
-      "livery": {
-        "car_id": 173,
-        "pattern": 12,
-        "color1": "ffffff",
-        "color2": "0af613",
-        "color3": "f30007"
-      },
-      "license_level": 18,
-      "session_start_time": "2026-10-05T16:00:00Z",
-      "winner_group_id": 414124,
-      "winner_name": "JD Rodriguez",
-      "winner_helmet": {
-        "pattern": 26,
-        "color1": "000000",
-        "color2": "ffffff",
-        "color3": "0a0a0a",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 14,
-      "start_position": 23,
-      "finish_position": 23,
-      "qualifying_time": 0,
-      "laps": 25,
-      "laps_led": 0,
-      "incidents": 12,
-      "points": 29,
-      "strength_of_field": 3119,
-      "subsession_id": 89145578,
-      "old_sub_level": 242,
-      "new_sub_level": 230,
-      "oldi_rating": 2373,
-      "newi_rating": 2331,
-      "track": {
-        "track_id": 485,
-        "track_name": "Circuit Zandvoort"
-      },
-      "drop_race": false,
       "season_year": 2026,
       "season_quarter": 4,
       "race_week_num": 2
