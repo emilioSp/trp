@@ -14,6 +14,54 @@
         "color3": "CFDD28"
       },
       "license_level": 17,
+      "session_start_time": "2026-12-21T17:15:00Z",
+      "winner_group_id": 1586731,
+      "winner_name": "Dominique Schulz",
+      "winner_helmet": {
+        "pattern": 1,
+        "color1": "ec232d",
+        "color2": "ffffff",
+        "color3": "2e358f",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 13,
+      "start_position": 6,
+      "finish_position": 4,
+      "qualifying_time": 0,
+      "laps": 12,
+      "laps_led": 0,
+      "incidents": 1,
+      "points": 114,
+      "strength_of_field": 2228,
+      "subsession_id": 90912314,
+      "old_sub_level": 146,
+      "new_sub_level": 163,
+      "oldi_rating": 2257,
+      "newi_rating": 2321,
+      "track": {
+        "track_id": 239,
+        "track_name": "Autodromo Nazionale Monza"
+      },
+      "drop_race": true,
+      "season_year": 2027,
+      "season_quarter": 1,
+      "race_week_num": 0
+    },
+    {
+      "season_id": 6663,
+      "series_id": 444,
+      "series_name": "GT3 Challenge Fixed by Fanatec",
+      "car_id": 156,
+      "car_class_id": 2708,
+      "livery": {
+        "car_id": 156,
+        "pattern": 21,
+        "color1": "FFFFFF",
+        "color2": "ED1C24",
+        "color3": "CFDD28"
+      },
+      "license_level": 17,
       "session_start_time": "2026-12-20T11:15:00Z",
       "winner_group_id": 1229781,
       "winner_name": "Emanuelec Marsilla",
@@ -431,54 +479,6 @@
       "season_year": 2026,
       "season_quarter": 4,
       "race_week_num": 3
-    },
-    {
-      "season_id": 6478,
-      "series_id": 444,
-      "series_name": "GT3 Challenge Fixed by Fanatec",
-      "car_id": 173,
-      "car_class_id": 2708,
-      "livery": {
-        "car_id": 173,
-        "pattern": 12,
-        "color1": "ffffff",
-        "color2": "0af613",
-        "color3": "f30007"
-      },
-      "license_level": 18,
-      "session_start_time": "2026-10-05T17:15:00Z",
-      "winner_group_id": 1160248,
-      "winner_name": "Damiën Curiel",
-      "winner_helmet": {
-        "pattern": 6,
-        "color1": "ad00ff",
-        "color2": "000000",
-        "color3": "000000",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 18,
-      "start_position": 17,
-      "finish_position": 13,
-      "qualifying_time": 0,
-      "laps": 12,
-      "laps_led": 0,
-      "incidents": 3,
-      "points": 41,
-      "strength_of_field": 2342,
-      "subsession_id": 89146683,
-      "old_sub_level": 230,
-      "new_sub_level": 237,
-      "oldi_rating": 2331,
-      "newi_rating": 2293,
-      "track": {
-        "track_id": 485,
-        "track_name": "Circuit Zandvoort"
-      },
-      "drop_race": true,
-      "season_year": 2026,
-      "season_quarter": 4,
-      "race_week_num": 2
     }
   ],
   "cust_id": 1229781
