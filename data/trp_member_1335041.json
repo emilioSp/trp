@@ -1,6 +1,54 @@
 {
   "races": [
     {
+      "season_id": 6666,
+      "series_id": 596,
+      "series_name": "GT3 Regional Tour by SensitHaptics - Europe",
+      "car_id": 173,
+      "car_class_id": 2708,
+      "livery": {
+        "car_id": 173,
+        "pattern": 4,
+        "color1": "F10C17",
+        "color2": "EFD41E",
+        "color3": "1E29C9"
+      },
+      "license_level": 18,
+      "session_start_time": "2026-12-22T17:45:00Z",
+      "winner_group_id": 1027955,
+      "winner_name": "Konstantin Morozov",
+      "winner_helmet": {
+        "pattern": 56,
+        "color1": "000000",
+        "color2": "930000",
+        "color3": "ffffff",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 14,
+      "start_position": 11,
+      "finish_position": 19,
+      "qualifying_time": 0,
+      "laps": 6,
+      "laps_led": 0,
+      "incidents": 12,
+      "points": 3,
+      "strength_of_field": 1934,
+      "subsession_id": 90937802,
+      "old_sub_level": 201,
+      "new_sub_level": 125,
+      "oldi_rating": 2019,
+      "newi_rating": 1922,
+      "track": {
+        "track_id": 239,
+        "track_name": "Autodromo Nazionale Monza"
+      },
+      "drop_race": false,
+      "season_year": 2027,
+      "season_quarter": 1,
+      "race_week_num": 1
+    },
+    {
       "season_id": 6663,
       "series_id": 444,
       "series_name": "GT3 Challenge Fixed by Fanatec",
@@ -431,54 +479,6 @@
       "season_year": 2026,
       "season_quarter": 4,
       "race_week_num": 5
-    },
-    {
-      "season_id": 6481,
-      "series_id": 596,
-      "series_name": "GT3 Regional Tour by SensitHaptics - Europe",
-      "car_id": 173,
-      "car_class_id": 2708,
-      "livery": {
-        "car_id": 173,
-        "pattern": 4,
-        "color1": "F10C17",
-        "color2": "EFD41E",
-        "color3": "1E29C9"
-      },
-      "license_level": 19,
-      "session_start_time": "2026-10-19T13:45:00Z",
-      "winner_group_id": 1385237,
-      "winner_name": "Simone Savini2",
-      "winner_helmet": {
-        "pattern": 1,
-        "color1": "ec232d",
-        "color2": "ffffff",
-        "color3": "2e358f",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 19,
-      "start_position": 8,
-      "finish_position": 5,
-      "qualifying_time": 0,
-      "laps": 12,
-      "laps_led": 0,
-      "incidents": 3,
-      "points": 102,
-      "strength_of_field": 2273,
-      "subsession_id": 89484760,
-      "old_sub_level": 353,
-      "new_sub_level": 355,
-      "oldi_rating": 2240,
-      "newi_rating": 2288,
-      "track": {
-        "track_id": 266,
-        "track_name": "Autodromo Internazionale Enzo e Dino Ferrari"
-      },
-      "drop_race": false,
-      "season_year": 2026,
-      "season_quarter": 4,
-      "race_week_num": 4
     }
   ],
   "cust_id": 1335041

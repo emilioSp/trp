@@ -1,6 +1,54 @@
 {
   "races": [
     {
+      "season_id": 6666,
+      "series_id": 596,
+      "series_name": "GT3 Regional Tour by SensitHaptics - Europe",
+      "car_id": 156,
+      "car_class_id": 2708,
+      "livery": {
+        "car_id": 156,
+        "pattern": 21,
+        "color1": "FFFFFF",
+        "color2": "ED1C24",
+        "color3": "CFDD28"
+      },
+      "license_level": 17,
+      "session_start_time": "2026-12-22T17:45:00Z",
+      "winner_group_id": 1386576,
+      "winner_name": "Felipe Allongue",
+      "winner_helmet": {
+        "pattern": 1,
+        "color1": "ff0000",
+        "color2": "000000",
+        "color3": "f2ff00",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 15,
+      "start_position": 14,
+      "finish_position": 9,
+      "qualifying_time": 0,
+      "laps": 12,
+      "laps_led": 0,
+      "incidents": 10,
+      "points": 81,
+      "strength_of_field": 2421,
+      "subsession_id": 90937800,
+      "old_sub_level": 163,
+      "new_sub_level": 137,
+      "oldi_rating": 2321,
+      "newi_rating": 2334,
+      "track": {
+        "track_id": 239,
+        "track_name": "Autodromo Nazionale Monza"
+      },
+      "drop_race": false,
+      "season_year": 2027,
+      "season_quarter": 1,
+      "race_week_num": 1
+    },
+    {
       "season_id": 6663,
       "series_id": 444,
       "series_name": "GT3 Challenge Fixed by Fanatec",
@@ -431,54 +479,6 @@
       "season_year": 2026,
       "season_quarter": 4,
       "race_week_num": 4
-    },
-    {
-      "season_id": 6477,
-      "series_id": 228,
-      "series_name": "GT Sprint Series by Simucube",
-      "car_id": 173,
-      "car_class_id": 2708,
-      "livery": {
-        "car_id": 173,
-        "pattern": 12,
-        "color1": "ffffff",
-        "color2": "0af613",
-        "color3": "f30007"
-      },
-      "license_level": 18,
-      "session_start_time": "2026-10-11T14:00:00Z",
-      "winner_group_id": 993147,
-      "winner_name": "Jan B Saamer",
-      "winner_helmet": {
-        "pattern": 24,
-        "color1": "000000",
-        "color2": "fff600",
-        "color3": "fff800",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 19,
-      "start_position": 17,
-      "finish_position": 15,
-      "qualifying_time": 0,
-      "laps": 22,
-      "laps_led": 0,
-      "incidents": 5,
-      "points": 55,
-      "strength_of_field": 3071,
-      "subsession_id": 89291129,
-      "old_sub_level": 237,
-      "new_sub_level": 247,
-      "oldi_rating": 2293,
-      "newi_rating": 2281,
-      "track": {
-        "track_id": 195,
-        "track_name": "Mobility Resort Motegi"
-      },
-      "drop_race": false,
-      "season_year": 2026,
-      "season_quarter": 4,
-      "race_week_num": 3
     }
   ],
   "cust_id": 1229781
