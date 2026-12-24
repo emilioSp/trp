@@ -86,8 +86,8 @@
     "country": "Italy",
     "classOrder": 4,
     "className": "B",
-    "safetyRating": 3.5,
-    "iRating": 1226
+    "safetyRating": 3.39,
+    "iRating": 1180
   },
   {
     "id": 1335041,
@@ -96,8 +96,8 @@
     "country": "Italy",
     "classOrder": 5,
     "className": "A",
-    "safetyRating": 1.25,
-    "iRating": 1922
+    "safetyRating": 1.23,
+    "iRating": 1853
   },
   {
     "id": 825369,
@@ -106,8 +106,8 @@
     "country": "Italy",
     "classOrder": 4,
     "className": "B",
-    "safetyRating": 2.65,
-    "iRating": 5319
+    "safetyRating": 3.64,
+    "iRating": 5302
   },
   {
     "id": 970331,
@@ -256,7 +256,7 @@
     "country": "Italy",
     "classOrder": 5,
     "className": "A",
-    "safetyRating": 4.2,
-    "iRating": 4678
+    "safetyRating": 4.12,
+    "iRating": 4646
   }
 ]

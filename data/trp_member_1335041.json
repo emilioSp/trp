@@ -13,6 +13,54 @@
         "color2": "EFD41E",
         "color3": "1E29C9"
       },
+      "license_level": 17,
+      "session_start_time": "2026-12-23T16:45:00Z",
+      "winner_group_id": 1539616,
+      "winner_name": "Andrea Galati",
+      "winner_helmet": {
+        "pattern": 1,
+        "color1": "ffffff",
+        "color2": "2e358f",
+        "color3": "ec232d",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 13,
+      "start_position": 13,
+      "finish_position": 16,
+      "qualifying_time": 0,
+      "laps": 4,
+      "laps_led": 0,
+      "incidents": 2,
+      "points": 18,
+      "strength_of_field": 1750,
+      "subsession_id": 90960818,
+      "old_sub_level": 125,
+      "new_sub_level": 123,
+      "oldi_rating": 1922,
+      "newi_rating": 1853,
+      "track": {
+        "track_id": 239,
+        "track_name": "Autodromo Nazionale Monza"
+      },
+      "drop_race": false,
+      "season_year": 2027,
+      "season_quarter": 1,
+      "race_week_num": 1
+    },
+    {
+      "season_id": 6666,
+      "series_id": 596,
+      "series_name": "GT3 Regional Tour by SensitHaptics - Europe",
+      "car_id": 173,
+      "car_class_id": 2708,
+      "livery": {
+        "car_id": 173,
+        "pattern": 4,
+        "color1": "F10C17",
+        "color2": "EFD41E",
+        "color3": "1E29C9"
+      },
       "license_level": 18,
       "session_start_time": "2026-12-22T17:45:00Z",
       "winner_group_id": 1027955,
@@ -43,7 +91,7 @@
         "track_id": 239,
         "track_name": "Autodromo Nazionale Monza"
       },
-      "drop_race": false,
+      "drop_race": true,
       "season_year": 2027,
       "season_quarter": 1,
       "race_week_num": 1
@@ -431,54 +479,6 @@
       "season_year": 2026,
       "season_quarter": 4,
       "race_week_num": 6
-    },
-    {
-      "season_id": 6481,
-      "series_id": 596,
-      "series_name": "GT3 Regional Tour by SensitHaptics - Europe",
-      "car_id": 173,
-      "car_class_id": 2708,
-      "livery": {
-        "car_id": 173,
-        "pattern": 4,
-        "color1": "F10C17",
-        "color2": "EFD41E",
-        "color3": "1E29C9"
-      },
-      "license_level": 19,
-      "session_start_time": "2026-10-22T11:45:00Z",
-      "winner_group_id": 1296118,
-      "winner_name": "Haoyi Zhu",
-      "winner_helmet": {
-        "pattern": 22,
-        "color1": "4f8c2e",
-        "color2": "ffffff",
-        "color3": "bce115",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 18,
-      "start_position": 17,
-      "finish_position": 16,
-      "qualifying_time": 0,
-      "laps": 11,
-      "laps_led": 0,
-      "incidents": 9,
-      "points": 41,
-      "strength_of_field": 3261,
-      "subsession_id": 89555530,
-      "old_sub_level": 355,
-      "new_sub_level": 325,
-      "oldi_rating": 2288,
-      "newi_rating": 2265,
-      "track": {
-        "track_id": 498,
-        "track_name": "Autodromo Internazionale del Mugello"
-      },
-      "drop_race": false,
-      "season_year": 2026,
-      "season_quarter": 4,
-      "race_week_num": 5
     }
   ],
   "cust_id": 1335041

@@ -1,6 +1,54 @@
 {
   "races": [
     {
+      "season_id": 6659,
+      "series_id": 476,
+      "series_name": "iRacing Porsche Cup - Fixed by CONSPIT",
+      "car_id": 208,
+      "car_class_id": 4093,
+      "livery": {
+        "car_id": 208,
+        "pattern": 13,
+        "color1": "000000",
+        "color2": "000000",
+        "color3": "000000"
+      },
+      "license_level": 15,
+      "session_start_time": "2026-12-23T16:45:00Z",
+      "winner_group_id": 1177074,
+      "winner_name": "Maksymilian Banaszkiewicz",
+      "winner_helmet": {
+        "pattern": 36,
+        "color1": "e9ecd4",
+        "color2": "ebecd4",
+        "color3": "000000",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 14,
+      "start_position": 13,
+      "finish_position": 17,
+      "qualifying_time": 0,
+      "laps": 12,
+      "laps_led": 0,
+      "incidents": 8,
+      "points": 20,
+      "strength_of_field": 1070,
+      "subsession_id": 90960804,
+      "old_sub_level": 350,
+      "new_sub_level": 339,
+      "oldi_rating": 1226,
+      "newi_rating": 1180,
+      "track": {
+        "track_id": 212,
+        "track_name": "Autódromo José Carlos Pace"
+      },
+      "drop_race": false,
+      "season_year": 2027,
+      "season_quarter": 1,
+      "race_week_num": 1
+    },
+    {
       "season_id": 6473,
       "series_id": 299,
       "series_name": "iRacing Porsche Cup by CONSPIT",
@@ -431,54 +479,6 @@
       "season_year": 2026,
       "season_quarter": 2,
       "race_week_num": 8
-    },
-    {
-      "season_id": 5936,
-      "series_id": 539,
-      "series_name": "IMSA iRacing Series - Fixed by GO Fast",
-      "car_id": 206,
-      "car_class_id": 4011,
-      "livery": {
-        "car_id": 206,
-        "pattern": 2,
-        "color1": "000000",
-        "color2": "000000",
-        "color3": "000000"
-      },
-      "license_level": 17,
-      "session_start_time": "2026-02-25T17:45:00Z",
-      "winner_group_id": 404584,
-      "winner_name": "Jamie Niks",
-      "winner_helmet": {
-        "pattern": 37,
-        "color1": "009227",
-        "color2": "520101",
-        "color3": "ca5500",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 18,
-      "start_position": 14,
-      "finish_position": 37,
-      "qualifying_time": 0,
-      "laps": 18,
-      "laps_led": 0,
-      "incidents": 21,
-      "points": 14,
-      "strength_of_field": 1410,
-      "subsession_id": 83842627,
-      "old_sub_level": 147,
-      "new_sub_level": 98,
-      "oldi_rating": 619,
-      "newi_rating": 599,
-      "track": {
-        "track_id": 239,
-        "track_name": "Autodromo Nazionale Monza"
-      },
-      "drop_race": false,
-      "season_year": 2026,
-      "season_quarter": 1,
-      "race_week_num": 10
     }
   ],
   "cust_id": 1152067
