@@ -1,6 +1,54 @@
 {
   "races": [
     {
+      "season_id": 6677,
+      "series_id": 455,
+      "series_name": "Formula Vee Series",
+      "car_id": 142,
+      "car_class_id": 4107,
+      "livery": {
+        "car_id": 142,
+        "pattern": 22,
+        "color1": "a50e0e",
+        "color2": "072ae1",
+        "color3": "320548"
+      },
+      "license_level": 18,
+      "session_start_time": "2026-12-24T10:30:00Z",
+      "winner_group_id": 1005511,
+      "winner_name": "Nathan Morony",
+      "winner_helmet": {
+        "pattern": 1,
+        "color1": "372a75",
+        "color2": "f1732e",
+        "color3": "ffffff",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 11,
+      "start_position": 2,
+      "finish_position": 2,
+      "qualifying_time": 0,
+      "laps": 7,
+      "laps_led": 0,
+      "incidents": 0,
+      "points": 100,
+      "strength_of_field": 1975,
+      "subsession_id": 90979073,
+      "old_sub_level": 281,
+      "new_sub_level": 293,
+      "oldi_rating": 3454,
+      "newi_rating": 3485,
+      "track": {
+        "track_id": 449,
+        "track_name": "Motorsport Arena Oschersleben"
+      },
+      "drop_race": false,
+      "season_year": 2027,
+      "season_quarter": 1,
+      "race_week_num": 1
+    },
+    {
       "season_id": 6715,
       "series_id": 538,
       "series_name": "Draft Master Challenge by Simagic",
@@ -426,54 +474,6 @@
       "track": {
         "track_id": 180,
         "track_name": "Oulton Park Circuit"
-      },
-      "drop_race": false,
-      "season_year": 2027,
-      "season_quarter": 1,
-      "race_week_num": 0
-    },
-    {
-      "season_id": 6642,
-      "series_id": 353,
-      "series_name": "Ferrari 296 Challenge",
-      "car_id": 203,
-      "car_class_id": 4082,
-      "livery": {
-        "car_id": 203,
-        "pattern": 22,
-        "color1": "000000",
-        "color2": "320A5A",
-        "color3": "0F1562"
-      },
-      "license_level": 19,
-      "session_start_time": "2026-12-17T17:15:00Z",
-      "winner_group_id": 677180,
-      "winner_name": "Paul Lavoisiere",
-      "winner_helmet": {
-        "pattern": 28,
-        "color1": "d7162d",
-        "color2": "fcf4f4",
-        "color3": "0a1aee",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 20,
-      "start_position": 3,
-      "finish_position": 5,
-      "qualifying_time": 0,
-      "laps": 12,
-      "laps_led": 0,
-      "incidents": 3,
-      "points": 84,
-      "strength_of_field": 1972,
-      "subsession_id": 90812932,
-      "old_sub_level": 354,
-      "new_sub_level": 354,
-      "oldi_rating": 2578,
-      "newi_rating": 2602,
-      "track": {
-        "track_id": 498,
-        "track_name": "Autodromo Internazionale del Mugello"
       },
       "drop_race": false,
       "season_year": 2027,

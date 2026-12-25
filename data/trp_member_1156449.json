@@ -14,6 +14,54 @@
         "color3": "ffffff"
       },
       "license_level": 10,
+      "session_start_time": "2026-12-24T13:15:00Z",
+      "winner_group_id": 1352103,
+      "winner_name": "Andrea Cavallaro",
+      "winner_helmet": {
+        "pattern": 1,
+        "color1": "2e358f",
+        "color2": "ec232d",
+        "color3": "0a0a0a",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 20,
+      "start_position": 2,
+      "finish_position": 21,
+      "qualifying_time": 0,
+      "laps": 1,
+      "laps_led": 0,
+      "incidents": 7,
+      "points": 4,
+      "strength_of_field": 1615,
+      "subsession_id": 90982424,
+      "old_sub_level": 280,
+      "new_sub_level": 264,
+      "oldi_rating": 2048,
+      "newi_rating": 1946,
+      "track": {
+        "track_id": 239,
+        "track_name": "Autodromo Nazionale Monza"
+      },
+      "drop_race": true,
+      "season_year": 2027,
+      "season_quarter": 1,
+      "race_week_num": 1
+    },
+    {
+      "season_id": 6688,
+      "series_id": 431,
+      "series_name": "Formula C -  Dallara F3 Series - by Thrustmaster",
+      "car_id": 106,
+      "car_class_id": 870,
+      "livery": {
+        "car_id": 106,
+        "pattern": 0,
+        "color1": "ff0000",
+        "color2": "000000",
+        "color3": "ffffff"
+      },
+      "license_level": 10,
       "session_start_time": "2026-12-22T15:15:00Z",
       "winner_group_id": 690462,
       "winner_name": "Alex Pilbeam",
@@ -431,54 +479,6 @@
       "season_year": 2026,
       "season_quarter": 4,
       "race_week_num": 2
-    },
-    {
-      "season_id": 6788,
-      "series_id": 449,
-      "series_name": "13th Week GT3 Challenge - Fixed",
-      "car_id": 220,
-      "car_class_id": 2708,
-      "livery": {
-        "car_id": 220,
-        "pattern": 1,
-        "color1": "ff0000",
-        "color2": "00ff00",
-        "color3": "0000ff"
-      },
-      "license_level": 13,
-      "session_start_time": "2026-12-09T13:00:00Z",
-      "winner_group_id": 1268867,
-      "winner_name": "Connor A Jupp",
-      "winner_helmet": {
-        "pattern": 1,
-        "color1": "ffffff",
-        "color2": "027600",
-        "color3": "7b8100",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 18,
-      "start_position": 12,
-      "finish_position": 7,
-      "qualifying_time": 0,
-      "laps": 9,
-      "laps_led": 0,
-      "incidents": 0,
-      "points": 161,
-      "strength_of_field": 3293,
-      "subsession_id": 90682263,
-      "old_sub_level": 191,
-      "new_sub_level": 263,
-      "oldi_rating": 2845,
-      "newi_rating": 2918,
-      "track": {
-        "track_id": 523,
-        "track_name": "Circuit de Spa-Francorchamps"
-      },
-      "drop_race": false,
-      "season_year": 2026,
-      "season_quarter": 4,
-      "race_week_num": 1
     }
   ],
   "cust_id": 1156449
