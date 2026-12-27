@@ -1,6 +1,54 @@
 {
   "races": [
     {
+      "season_id": 6816,
+      "series_id": 47,
+      "series_name": "NASCAR iRacing Class C Series",
+      "car_id": 123,
+      "car_class_id": 71,
+      "livery": {
+        "car_id": 123,
+        "pattern": 20,
+        "color1": "000000",
+        "color2": "320A5A",
+        "color3": "0F1562"
+      },
+      "license_level": 18,
+      "session_start_time": "2026-12-26T16:45:00Z",
+      "winner_group_id": 1183670,
+      "winner_name": "Todd Rogers5",
+      "winner_helmet": {
+        "pattern": 50,
+        "color1": "62fc19",
+        "color2": "3a2a39",
+        "color3": "e9e721",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 18,
+      "start_position": 10,
+      "finish_position": 3,
+      "qualifying_time": 0,
+      "laps": 52,
+      "laps_led": 1,
+      "incidents": 7,
+      "points": 108,
+      "strength_of_field": 1886,
+      "subsession_id": 91031020,
+      "old_sub_level": 234,
+      "new_sub_level": 228,
+      "oldi_rating": 1818,
+      "newi_rating": 1900,
+      "track": {
+        "track_id": 116,
+        "track_name": "Talladega Superspeedway"
+      },
+      "drop_race": false,
+      "season_year": 2027,
+      "season_quarter": 1,
+      "race_week_num": 1
+    },
+    {
       "season_id": 6677,
       "series_id": 455,
       "series_name": "Formula Vee Series",
@@ -428,54 +476,6 @@
         "track_name": "Autodromo Internazionale del Mugello"
       },
       "drop_race": true,
-      "season_year": 2027,
-      "season_quarter": 1,
-      "race_week_num": 0
-    },
-    {
-      "season_id": 6677,
-      "series_id": 455,
-      "series_name": "Formula Vee Series",
-      "car_id": 142,
-      "car_class_id": 4107,
-      "livery": {
-        "car_id": 142,
-        "pattern": 22,
-        "color1": "a50e0e",
-        "color2": "072ae1",
-        "color3": "320548"
-      },
-      "license_level": 18,
-      "session_start_time": "2026-12-19T09:30:00Z",
-      "winner_group_id": 950353,
-      "winner_name": "Simone Tegas",
-      "winner_helmet": {
-        "pattern": 35,
-        "color1": "000000",
-        "color2": "320a5a",
-        "color3": "0f1562",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 18,
-      "start_position": 2,
-      "finish_position": 1,
-      "qualifying_time": 0,
-      "laps": 7,
-      "laps_led": 3,
-      "incidents": 1,
-      "points": 105,
-      "strength_of_field": 1824,
-      "subsession_id": 90853199,
-      "old_sub_level": 275,
-      "new_sub_level": 281,
-      "oldi_rating": 3410,
-      "newi_rating": 3454,
-      "track": {
-        "track_id": 180,
-        "track_name": "Oulton Park Circuit"
-      },
-      "drop_race": false,
       "season_year": 2027,
       "season_quarter": 1,
       "race_week_num": 0
