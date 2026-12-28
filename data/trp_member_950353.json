@@ -1,6 +1,54 @@
 {
   "races": [
     {
+      "season_id": 6817,
+      "series_id": 62,
+      "series_name": "NASCAR iRacing Class B Series",
+      "car_id": 115,
+      "car_class_id": 1455,
+      "livery": {
+        "car_id": 115,
+        "pattern": 13,
+        "color1": "000000",
+        "color2": "320a5a",
+        "color3": "0f1562"
+      },
+      "license_level": 18,
+      "session_start_time": "2026-12-27T18:00:00Z",
+      "winner_group_id": 997082,
+      "winner_name": "Nick Hulslander2",
+      "winner_helmet": {
+        "pattern": 34,
+        "color1": "797979",
+        "color2": "000000",
+        "color3": "000000",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 20,
+      "start_position": 9,
+      "finish_position": 5,
+      "qualifying_time": 0,
+      "laps": 57,
+      "laps_led": 0,
+      "incidents": 2,
+      "points": 118,
+      "strength_of_field": 2309,
+      "subsession_id": 91057664,
+      "old_sub_level": 228,
+      "new_sub_level": 243,
+      "oldi_rating": 1900,
+      "newi_rating": 1978,
+      "track": {
+        "track_id": 136,
+        "track_name": "[Legacy] Pocono Raceway - 2009"
+      },
+      "drop_race": false,
+      "season_year": 2027,
+      "season_quarter": 1,
+      "race_week_num": 1
+    },
+    {
       "season_id": 6816,
       "series_id": 47,
       "series_name": "NASCAR iRacing Class C Series",
@@ -428,54 +476,6 @@
         "track_name": "Nashville Superspeedway"
       },
       "drop_race": false,
-      "season_year": 2027,
-      "season_quarter": 1,
-      "race_week_num": 0
-    },
-    {
-      "season_id": 6642,
-      "series_id": 353,
-      "series_name": "Ferrari 296 Challenge",
-      "car_id": 203,
-      "car_class_id": 4082,
-      "livery": {
-        "car_id": 203,
-        "pattern": 22,
-        "color1": "000000",
-        "color2": "320A5A",
-        "color3": "0F1562"
-      },
-      "license_level": 19,
-      "session_start_time": "2026-12-19T10:15:00Z",
-      "winner_group_id": 609337,
-      "winner_name": "Ramon Solã",
-      "winner_helmet": {
-        "pattern": 20,
-        "color1": "0e0d0d",
-        "color2": "2c2b25",
-        "color3": "5f15d6",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 18,
-      "start_position": 4,
-      "finish_position": 5,
-      "qualifying_time": 0,
-      "laps": 12,
-      "laps_led": 0,
-      "incidents": 3,
-      "points": 64,
-      "strength_of_field": 2299,
-      "subsession_id": 90853820,
-      "old_sub_level": 354,
-      "new_sub_level": 354,
-      "oldi_rating": 2602,
-      "newi_rating": 2596,
-      "track": {
-        "track_id": 498,
-        "track_name": "Autodromo Internazionale del Mugello"
-      },
-      "drop_race": true,
       "season_year": 2027,
       "season_quarter": 1,
       "race_week_num": 0
