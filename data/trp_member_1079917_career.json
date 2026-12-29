@@ -22,20 +22,20 @@
     {
       "category_id": 5,
       "category": "Sports Car",
-      "starts": 751,
+      "starts": 752,
       "wins": 42,
       "top5": 249,
       "poles": 41,
-      "avg_start_position": 11,
+      "avg_start_position": 10,
       "avg_finish_position": 9,
-      "laps": 12654,
-      "laps_led": 426,
-      "avg_incidents": 4.7654,
+      "laps": 12666,
+      "laps_led": 430,
+      "avg_incidents": 4.7631,
       "avg_points": 87,
       "win_percentage": 5.59,
-      "top5_percentage": 33.16,
-      "laps_led_percentage": 3.37,
-      "poles_percentage": 5.46
+      "top5_percentage": 33.11,
+      "laps_led_percentage": 3.39,
+      "poles_percentage": 5.45
     },
     {
       "category_id": 6,

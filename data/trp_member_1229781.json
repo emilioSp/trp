@@ -1,6 +1,54 @@
 {
   "races": [
     {
+      "season_id": 6631,
+      "series_id": 514,
+      "series_name": "Toyota GR86 Cup by SIMAGIC",
+      "car_id": 160,
+      "car_class_id": 4012,
+      "livery": {
+        "car_id": 160,
+        "pattern": 1,
+        "color1": "FF0000",
+        "color2": "00FF00",
+        "color3": "0000FF"
+      },
+      "license_level": 17,
+      "session_start_time": "2026-12-28T17:45:00Z",
+      "winner_group_id": 952603,
+      "winner_name": "Matteo Palazzo",
+      "winner_helmet": {
+        "pattern": 60,
+        "color1": "58e800",
+        "color2": "161f10",
+        "color3": "d71e1e",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 13,
+      "start_position": 15,
+      "finish_position": 9,
+      "qualifying_time": 0,
+      "laps": 9,
+      "laps_led": 0,
+      "incidents": 5,
+      "points": 82,
+      "strength_of_field": 2773,
+      "subsession_id": 91081808,
+      "old_sub_level": 137,
+      "new_sub_level": 132,
+      "oldi_rating": 2334,
+      "newi_rating": 2350,
+      "track": {
+        "track_id": 403,
+        "track_name": "Red Bull Ring"
+      },
+      "drop_race": false,
+      "season_year": 2027,
+      "season_quarter": 1,
+      "race_week_num": 1
+    },
+    {
       "season_id": 6666,
       "series_id": 596,
       "series_name": "GT3 Regional Tour by SensitHaptics - Europe",
@@ -431,54 +479,6 @@
       "season_year": 2026,
       "season_quarter": 4,
       "race_week_num": 5
-    },
-    {
-      "season_id": 6481,
-      "series_id": 596,
-      "series_name": "GT3 Regional Tour by SensitHaptics - Europe",
-      "car_id": 173,
-      "car_class_id": 2708,
-      "livery": {
-        "car_id": 173,
-        "pattern": 12,
-        "color1": "ffffff",
-        "color2": "0af613",
-        "color3": "f30007"
-      },
-      "license_level": 18,
-      "session_start_time": "2026-10-17T15:45:00Z",
-      "winner_group_id": 734814,
-      "winner_name": "Robin Dönni",
-      "winner_helmet": {
-        "pattern": 24,
-        "color1": "f23f8a",
-        "color2": "0a0a0a",
-        "color3": "7b097a",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 14,
-      "start_position": 8,
-      "finish_position": 9,
-      "qualifying_time": 0,
-      "laps": 12,
-      "laps_led": 0,
-      "incidents": 10,
-      "points": 75,
-      "strength_of_field": 2228,
-      "subsession_id": 89438128,
-      "old_sub_level": 247,
-      "new_sub_level": 229,
-      "oldi_rating": 2281,
-      "newi_rating": 2289,
-      "track": {
-        "track_id": 266,
-        "track_name": "Autodromo Internazionale Enzo e Dino Ferrari"
-      },
-      "drop_race": false,
-      "season_year": 2026,
-      "season_quarter": 4,
-      "race_week_num": 4
     }
   ],
   "cust_id": 1229781

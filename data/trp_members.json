@@ -46,8 +46,8 @@
     "country": "Italy",
     "classOrder": 5,
     "className": "A",
-    "safetyRating": 1.37,
-    "iRating": 2334
+    "safetyRating": 1.32,
+    "iRating": 2350
   },
   {
     "id": 887493,
@@ -104,9 +104,9 @@
     "name": "Simone Donchi",
     "memberSince": "2022-09-23",
     "country": "Italy",
-    "classOrder": 4,
-    "className": "B",
-    "safetyRating": 3.73,
+    "classOrder": 5,
+    "className": "A",
+    "safetyRating": 3.44,
     "iRating": 5329
   },
   {
@@ -256,7 +256,7 @@
     "country": "Italy",
     "classOrder": 5,
     "className": "A",
-    "safetyRating": 4.2,
-    "iRating": 4676
+    "safetyRating": 4.15,
+    "iRating": 4611
   }
 ]
