@@ -14,6 +14,54 @@
         "color3": "fffa00"
       },
       "license_level": 19,
+      "session_start_time": "2026-12-29T18:45:00Z",
+      "winner_group_id": 83741,
+      "winner_name": "Andre Castro",
+      "winner_helmet": {
+        "pattern": 30,
+        "color1": "ffef26",
+        "color2": "d90d26",
+        "color3": "031adc",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 18,
+      "start_position": 5,
+      "finish_position": 5,
+      "qualifying_time": 0,
+      "laps": 10,
+      "laps_led": 1,
+      "incidents": 3,
+      "points": 170,
+      "strength_of_field": 4097,
+      "subsession_id": 91108154,
+      "old_sub_level": 361,
+      "new_sub_level": 355,
+      "oldi_rating": 4732,
+      "newi_rating": 4767,
+      "track": {
+        "track_id": 192,
+        "track_name": "Daytona International Speedway"
+      },
+      "drop_race": false,
+      "season_year": 2027,
+      "season_quarter": 1,
+      "race_week_num": 2
+    },
+    {
+      "season_id": 6645,
+      "series_id": 430,
+      "series_name": "TCR Virtual Challenge - Fixed",
+      "car_id": 146,
+      "car_class_id": 3189,
+      "livery": {
+        "car_id": 146,
+        "pattern": 9,
+        "color1": "09ffc2",
+        "color2": "0080ff",
+        "color3": "fffa00"
+      },
+      "license_level": 19,
       "session_start_time": "2026-12-27T14:45:00Z",
       "winner_group_id": 541667,
       "winner_name": "James Dennison",
@@ -431,54 +479,6 @@
       "season_year": 2027,
       "season_quarter": 1,
       "race_week_num": 1
-    },
-    {
-      "season_id": 6645,
-      "series_id": 430,
-      "series_name": "TCR Virtual Challenge - Fixed",
-      "car_id": 146,
-      "car_class_id": 3189,
-      "livery": {
-        "car_id": 146,
-        "pattern": 9,
-        "color1": "09ffc2",
-        "color2": "0080ff",
-        "color3": "fffa00"
-      },
-      "license_level": 18,
-      "session_start_time": "2026-12-20T14:45:00Z",
-      "winner_group_id": 526580,
-      "winner_name": "Petr Hermoch",
-      "winner_helmet": {
-        "pattern": 3,
-        "color1": "e8002d",
-        "color2": "ffffff",
-        "color3": "e8002d",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 18,
-      "start_position": 3,
-      "finish_position": 2,
-      "qualifying_time": 0,
-      "laps": 14,
-      "laps_led": 0,
-      "incidents": 3,
-      "points": 155,
-      "strength_of_field": 2747,
-      "subsession_id": 90885054,
-      "old_sub_level": 250,
-      "new_sub_level": 254,
-      "oldi_rating": 4523,
-      "newi_rating": 4565,
-      "track": {
-        "track_id": 185,
-        "track_name": "Oulton Park Circuit"
-      },
-      "drop_race": false,
-      "season_year": 2027,
-      "season_quarter": 1,
-      "race_week_num": 0
     }
   ],
   "cust_id": 970331
