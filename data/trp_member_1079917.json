@@ -1,6 +1,102 @@
 {
   "races": [
     {
+      "season_id": 6645,
+      "series_id": 430,
+      "series_name": "TCR Virtual Challenge - Fixed",
+      "car_id": 153,
+      "car_class_id": 3189,
+      "livery": {
+        "car_id": 153,
+        "pattern": 17,
+        "color1": "797a7c",
+        "color2": "c9e80d",
+        "color3": "12e6ec"
+      },
+      "license_level": 19,
+      "session_start_time": "2026-12-30T20:45:00Z",
+      "winner_group_id": 1079917,
+      "winner_name": "Augusto Saccoccio",
+      "winner_helmet": {
+        "pattern": 23,
+        "color1": "ebf0f3",
+        "color2": "ececf1",
+        "color3": "e9ebef",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 19,
+      "start_position": 4,
+      "finish_position": 1,
+      "qualifying_time": 0,
+      "laps": 11,
+      "laps_led": 7,
+      "incidents": 1,
+      "points": 220,
+      "strength_of_field": 3840,
+      "subsession_id": 91135366,
+      "old_sub_level": 361,
+      "new_sub_level": 366,
+      "oldi_rating": 4600,
+      "newi_rating": 4676,
+      "track": {
+        "track_id": 192,
+        "track_name": "Daytona International Speedway"
+      },
+      "drop_race": false,
+      "season_year": 2027,
+      "season_quarter": 1,
+      "race_week_num": 2
+    },
+    {
+      "season_id": 6646,
+      "series_id": 503,
+      "series_name": "TCR Virtual Challenge",
+      "car_id": 210,
+      "car_class_id": 3189,
+      "livery": {
+        "car_id": 210,
+        "pattern": 19,
+        "color1": "24acf9",
+        "color2": "1e20e8",
+        "color3": "0a35e9"
+      },
+      "license_level": 19,
+      "session_start_time": "2026-12-30T13:45:00Z",
+      "winner_group_id": 365890,
+      "winner_name": "Thomas Brown10",
+      "winner_helmet": {
+        "pattern": 42,
+        "color1": "bbff00",
+        "color2": "000000",
+        "color3": "ff00ac",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 20,
+      "start_position": 6,
+      "finish_position": 2,
+      "qualifying_time": 0,
+      "laps": 11,
+      "laps_led": 0,
+      "incidents": 0,
+      "points": 203,
+      "strength_of_field": 4027,
+      "subsession_id": 91127965,
+      "old_sub_level": 351,
+      "new_sub_level": 361,
+      "oldi_rating": 4529,
+      "newi_rating": 4600,
+      "track": {
+        "track_id": 192,
+        "track_name": "Daytona International Speedway"
+      },
+      "drop_race": false,
+      "season_year": 2027,
+      "season_quarter": 1,
+      "race_week_num": 2
+    },
+    {
       "season_id": 6665,
       "series_id": 595,
       "series_name": "GT3 Regional Tour by SensitHaptics - Americas",
@@ -91,7 +187,7 @@
         "track_id": 192,
         "track_name": "Daytona International Speedway"
       },
-      "drop_race": false,
+      "drop_race": true,
       "season_year": 2027,
       "season_quarter": 1,
       "race_week_num": 2
@@ -383,102 +479,6 @@
       "season_year": 2026,
       "season_quarter": 4,
       "race_week_num": 11
-    },
-    {
-      "season_id": 6488,
-      "series_id": 539,
-      "series_name": "IMSA iRacing Series - Fixed by GO Fast",
-      "car_id": 133,
-      "car_class_id": 4011,
-      "livery": {
-        "car_id": 133,
-        "pattern": 3,
-        "color1": "24acf9",
-        "color2": "1e20e8",
-        "color3": "0a35e9"
-      },
-      "license_level": 20,
-      "session_start_time": "2026-11-30T13:45:00Z",
-      "winner_group_id": 937637,
-      "winner_name": "Federico Crisafulli",
-      "winner_helmet": {
-        "pattern": 65,
-        "color1": "ffed00",
-        "color2": "ff0000",
-        "color3": "ffed00",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 20,
-      "start_position": 6,
-      "finish_position": 3,
-      "qualifying_time": 0,
-      "laps": 18,
-      "laps_led": 0,
-      "incidents": 4,
-      "points": 125,
-      "strength_of_field": 2158,
-      "subsession_id": 90488825,
-      "old_sub_level": 444,
-      "new_sub_level": 442,
-      "oldi_rating": 4594,
-      "newi_rating": 4622,
-      "track": {
-        "track_id": 95,
-        "track_name": "Sebring International Raceway"
-      },
-      "drop_race": true,
-      "season_year": 2026,
-      "season_quarter": 4,
-      "race_week_num": 10
-    },
-    {
-      "season_id": 6488,
-      "series_id": 539,
-      "series_name": "IMSA iRacing Series - Fixed by GO Fast",
-      "car_id": 133,
-      "car_class_id": 4011,
-      "livery": {
-        "car_id": 133,
-        "pattern": 3,
-        "color1": "24acf9",
-        "color2": "1e20e8",
-        "color3": "0a35e9"
-      },
-      "license_level": 19,
-      "session_start_time": "2026-11-27T13:45:00Z",
-      "winner_group_id": 988543,
-      "winner_name": "Stefano Croci",
-      "winner_helmet": {
-        "pattern": 56,
-        "color1": "b435f0",
-        "color2": "111111",
-        "color3": "1cff00",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 18,
-      "start_position": 6,
-      "finish_position": 4,
-      "qualifying_time": 0,
-      "laps": 18,
-      "laps_led": 0,
-      "incidents": 1,
-      "points": 179,
-      "strength_of_field": 3593,
-      "subsession_id": 90416850,
-      "old_sub_level": 384,
-      "new_sub_level": 444,
-      "oldi_rating": 4543,
-      "newi_rating": 4594,
-      "track": {
-        "track_id": 95,
-        "track_name": "Sebring International Raceway"
-      },
-      "drop_race": false,
-      "season_year": 2026,
-      "season_quarter": 4,
-      "race_week_num": 10
     }
   ],
   "cust_id": 1079917
