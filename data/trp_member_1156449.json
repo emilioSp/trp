@@ -1,6 +1,54 @@
 {
   "races": [
     {
+      "season_id": 6666,
+      "series_id": 596,
+      "series_name": "GT3 Regional Tour by SensitHaptics - Europe",
+      "car_id": 184,
+      "car_class_id": 2708,
+      "livery": {
+        "car_id": 184,
+        "pattern": 11,
+        "color1": "000000",
+        "color2": "FF0000",
+        "color3": "FFFFFF"
+      },
+      "license_level": 14,
+      "session_start_time": "2027-01-01T14:45:00Z",
+      "winner_group_id": 389985,
+      "winner_name": "Francesco Celentano",
+      "winner_helmet": {
+        "pattern": 64,
+        "color1": "050504",
+        "color2": "151515",
+        "color3": "0e0e0d",
+        "face_type": 0,
+        "helmet_type": 0
+      },
+      "winner_license_level": 13,
+      "start_position": 17,
+      "finish_position": 11,
+      "qualifying_time": 0,
+      "laps": 13,
+      "laps_led": 0,
+      "incidents": 16,
+      "points": 88,
+      "strength_of_field": 3337,
+      "subsession_id": 91176874,
+      "old_sub_level": 260,
+      "new_sub_level": 233,
+      "oldi_rating": 2922,
+      "newi_rating": 2923,
+      "track": {
+        "track_id": 390,
+        "track_name": "Hockenheimring Baden-Württemberg"
+      },
+      "drop_race": false,
+      "season_year": 2027,
+      "season_quarter": 1,
+      "race_week_num": 2
+    },
+    {
       "season_id": 6665,
       "series_id": 595,
       "series_name": "GT3 Regional Tour by SensitHaptics - Americas",
@@ -428,54 +476,6 @@
         "track_name": "Autodromo Nazionale Monza"
       },
       "drop_race": false,
-      "season_year": 2027,
-      "season_quarter": 1,
-      "race_week_num": 0
-    },
-    {
-      "season_id": 6662,
-      "series_id": 228,
-      "series_name": "GT Sprint Series by Simucube",
-      "car_id": 184,
-      "car_class_id": 2708,
-      "livery": {
-        "car_id": 184,
-        "pattern": 11,
-        "color1": "000000",
-        "color2": "FF0000",
-        "color3": "FFFFFF"
-      },
-      "license_level": 14,
-      "session_start_time": "2026-12-15T14:00:00Z",
-      "winner_group_id": 1166273,
-      "winner_name": "Burt Gildenhuys",
-      "winner_helmet": {
-        "pattern": 6,
-        "color1": "ffffff",
-        "color2": "000000",
-        "color3": "000000",
-        "face_type": 0,
-        "helmet_type": 0
-      },
-      "winner_license_level": 19,
-      "start_position": 13,
-      "finish_position": 17,
-      "qualifying_time": 0,
-      "laps": 22,
-      "laps_led": 0,
-      "incidents": 8,
-      "points": 75,
-      "strength_of_field": 2831,
-      "subsession_id": 90762104,
-      "old_sub_level": 263,
-      "new_sub_level": 261,
-      "oldi_rating": 2918,
-      "newi_rating": 2902,
-      "track": {
-        "track_id": 239,
-        "track_name": "Autodromo Nazionale Monza"
-      },
-      "drop_race": true,
       "season_year": 2027,
       "season_quarter": 1,
       "race_week_num": 0
